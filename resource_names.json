@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updated": "2026-12-01",
   "languageNames": {
     "de": "Deutsch",
@@ -20,6 +20,8 @@
       "pieces": "pcs",
       "containers": "containers",
       "payment": "Payment",
+      "tokens": "Tokens",
+      "and": "and",
       "orderName": "Order name",
       "reminder": {
         "title": "Reminder",
@@ -44,6 +46,8 @@
       "pieces": "Stück",
       "containers": "Container",
       "payment": "Bezahlung",
+      "tokens": "Tokens",
+      "and": "und",
       "orderName": "Auftragsname",
       "reminder": {
         "title": "Erinnerung",
@@ -68,6 +72,8 @@
       "pieces": "stuks",
       "containers": "containers",
       "payment": "Betaling",
+      "tokens": "tokens",
+      "and": "en",
       "orderName": "Opdrachtnaam",
       "reminder": {
         "title": "Herinnering",
@@ -92,6 +98,8 @@
       "pieces": "pièces",
       "containers": "conteneurs",
       "payment": "Paiement",
+      "tokens": "jetons",
+      "and": "et",
       "orderName": "Nom de la commande",
       "reminder": {
         "title": "Rappel",
@@ -116,6 +124,8 @@
       "pieces": "db",
       "containers": "konténer",
       "payment": "Fizetés",
+      "tokens": "token",
+      "and": "és",
       "orderName": "Megbízás neve",
       "reminder": {
         "title": "Emlékeztető",
@@ -140,6 +150,8 @@
       "pieces": "unidades",
       "containers": "contentores",
       "payment": "Pagamento",
+      "tokens": "tokens",
+      "and": "e",
       "orderName": "Nome da encomenda",
       "reminder": {
         "title": "Lembrete",
