@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updated": "2026-12-01",
   "languageNames": {
     "de": "Deutsch",
@@ -33,7 +33,10 @@
           ":flag_gb: A new alliance research has been started: {forschung}",
           "{auftrag_details}"
         ],
-        "researchName": "Research name"
+        "researchName": "Research name",
+        "price": "Price",
+        "duration": "Research time",
+        "durationNote": "starts once all goods have been delivered"
       }
     },
     "de": {
@@ -59,7 +62,10 @@
           ":flag_de: Eine neue Allianzforschung wurde gestartet: {forschung}",
           "{auftrag_details}"
         ],
-        "researchName": "Forschungsname"
+        "researchName": "Forschungsname",
+        "price": "Preis",
+        "duration": "Forschungsdauer",
+        "durationNote": "beginnt erst, wenn alle Waren geliefert sind"
       }
     },
     "nl": {
@@ -85,7 +91,10 @@
           ":flag_nl: Er is een nieuw alliantieonderzoek gestart: {forschung}",
           "{auftrag_details}"
         ],
-        "researchName": "Onderzoeksnaam"
+        "researchName": "Onderzoeksnaam",
+        "price": "Prijs",
+        "duration": "Onderzoeksduur",
+        "durationNote": "begint pas wanneer alle goederen geleverd zijn"
       }
     },
     "fr": {
@@ -111,7 +120,10 @@
           ":flag_fr: Une nouvelle recherche d'alliance a été lancée : {forschung}",
           "{auftrag_details}"
         ],
-        "researchName": "Nom de la recherche"
+        "researchName": "Nom de la recherche",
+        "price": "Prix",
+        "duration": "Durée de recherche",
+        "durationNote": "commence une fois toutes les marchandises livrées"
       }
     },
     "hu": {
@@ -137,7 +149,10 @@
           ":flag_hu: Új szövetségi kutatás indult: {forschung}",
           "{auftrag_details}"
         ],
-        "researchName": "Kutatás neve"
+        "researchName": "Kutatás neve",
+        "price": "Ár",
+        "duration": "Kutatási idő",
+        "durationNote": "csak akkor indul, ha minden áru leszállításra került"
       }
     },
     "pt": {
@@ -163,7 +178,10 @@
           ":flag_pt: Foi iniciada uma nova pesquisa da aliança: {forschung}",
           "{auftrag_details}"
         ],
-        "researchName": "Nome da pesquisa"
+        "researchName": "Nome da pesquisa",
+        "price": "Preço",
+        "duration": "Duração da pesquisa",
+        "durationNote": "só começa quando todas as mercadorias forem entregues"
       }
     }
   },
