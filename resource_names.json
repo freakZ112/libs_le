@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updated": "2026-10-04",
+  "version": 5,
+  "updated": "2026-12-01",
   "languageNames": {
     "de": "Deutsch",
     "en": "English",
@@ -24,6 +24,14 @@
       "reminder": {
         "title": "Reminder",
         "message": "The alliance order ends in {rest} and has not been fully delivered yet. The following products are still missing:"
+      },
+      "research": {
+        "message": [
+          "📢 **Alliance Notification** 📢",
+          ":flag_gb: A new alliance research has been started: {forschung}",
+          "{auftrag_details}"
+        ],
+        "researchName": "Research name"
       }
     },
     "de": {
@@ -40,6 +48,14 @@
       "reminder": {
         "title": "Erinnerung",
         "message": "Der Allianzauftrag endet in {rest} und ist noch nicht vollständig beliefert. Folgende Produkte fehlen noch:"
+      },
+      "research": {
+        "message": [
+          "📢 **Allianzbenachrichtigung** 📢",
+          ":flag_de: Eine neue Allianzforschung wurde gestartet: {forschung}",
+          "{auftrag_details}"
+        ],
+        "researchName": "Forschungsname"
       }
     },
     "nl": {
@@ -56,6 +72,14 @@
       "reminder": {
         "title": "Herinnering",
         "message": "De alliantieopdracht eindigt over {rest} en is nog niet volledig geleverd. De volgende producten ontbreken nog:"
+      },
+      "research": {
+        "message": [
+          "📢 **Alliantiemelding** 📢",
+          ":flag_nl: Er is een nieuw alliantieonderzoek gestart: {forschung}",
+          "{auftrag_details}"
+        ],
+        "researchName": "Onderzoeksnaam"
       }
     },
     "fr": {
@@ -72,6 +96,14 @@
       "reminder": {
         "title": "Rappel",
         "message": "La commande d'alliance se termine dans {rest} et n'est pas encore entièrement livrée. Les produits suivants manquent encore :"
+      },
+      "research": {
+        "message": [
+          "📢 **Notification d'alliance** 📢",
+          ":flag_fr: Une nouvelle recherche d'alliance a été lancée : {forschung}",
+          "{auftrag_details}"
+        ],
+        "researchName": "Nom de la recherche"
       }
     },
     "hu": {
@@ -88,6 +120,14 @@
       "reminder": {
         "title": "Emlékeztető",
         "message": "A szövetségi megbízás {rest} múlva lejár, és még nincs teljesen leszállítva. A következő termékek még hiányoznak:"
+      },
+      "research": {
+        "message": [
+          "📢 **Szövetségi értesítés** 📢",
+          ":flag_hu: Új szövetségi kutatás indult: {forschung}",
+          "{auftrag_details}"
+        ],
+        "researchName": "Kutatás neve"
       }
     },
     "pt": {
@@ -104,6 +144,14 @@
       "reminder": {
         "title": "Lembrete",
         "message": "A encomenda da aliança termina em {rest} e ainda não foi totalmente entregue. Os seguintes produtos ainda estão em falta:"
+      },
+      "research": {
+        "message": [
+          "📢 **Notificação da aliança** 📢",
+          ":flag_pt: Foi iniciada uma nova pesquisa da aliança: {forschung}",
+          "{auftrag_details}"
+        ],
+        "researchName": "Nome da pesquisa"
       }
     }
   },
