@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updated": "2026-12-01",
+  "version": 8,
+  "updated": "2026-12-02",
   "languageNames": {
     "de": "Deutsch",
     "en": "English",
@@ -186,13 +186,61 @@
     }
   },
   "names": {
+    "res_aluminium_aerosol_can": {
+      "de": "Spraydose",
+      "en": "Aerosol can",
+      "nl": "Spuitbus",
+      "fr": "Bombe aérosol",
+      "hu": "Aeroszolos flakon",
+      "pt": "Lata de aerossol"
+    },
+    "res_aluminium_beverage_can": {
+      "de": "Getränkedose",
+      "en": "Beverage can",
+      "nl": "Drankblikje",
+      "fr": "Canette de boisson",
+      "hu": "Italosdoboz",
+      "pt": "Lata de bebida"
+    },
+    "res_aluminium_car_part": {
+      "de": "Aluminiumkarosserie",
+      "en": "Aluminum car body",
+      "nl": "Aluminium carrosserie",
+      "fr": "Carrosserie en aluminium",
+      "hu": "Alumínium autókarosszéria",
+      "pt": "Carroceria de alumínio"
+    },
+    "res_aluminium_ingot": {
+      "de": "Aluminiumstange",
+      "en": "Aluminum bar",
+      "nl": "Aluminiumstaaf",
+      "fr": "Barre d’aluminium",
+      "hu": "Alumíniumrúd",
+      "pt": "Barra de alumínio"
+    },
+    "res_aluminium_sheet": {
+      "de": "Aluminiumblech",
+      "en": "Aluminum sheet",
+      "nl": "Aluminiumplaat",
+      "fr": "Tôle d’aluminium",
+      "hu": "Alumíniumlemez",
+      "pt": "Chapa de alumínio"
+    },
+    "res_aluminium_wheel_rim": {
+      "de": "Felge",
+      "en": "Wheel rim",
+      "nl": "Velg",
+      "fr": "Jante",
+      "hu": "Keréktárcsa",
+      "pt": "Aro de roda"
+    },
     "res_apple_cider_cleaner": {
       "de": "Apfelreiniger",
       "en": "Apple Cleaner",
       "nl": "Appelreiniger",
       "fr": "Nettoyant à la pomme",
       "hu": "Almás tisztítószer",
-      "pt": "Produto de limpeza de maçã"
+      "pt": "Limpador de maçã"
     },
     "res_apple_jam": {
       "de": "Apfelgelee",
@@ -233,6 +281,14 @@
       "fr": "Sac",
       "hu": "Táska",
       "pt": "Saco"
+    },
+    "res_bauxit": {
+      "de": "Bauxiterz",
+      "en": "Bauxite ore",
+      "nl": "Bauxieterts",
+      "fr": "Minerai de bauxite",
+      "hu": "Bauxitérc",
+      "pt": "Minério de bauxita"
     },
     "res_bio_plastic_granules": {
       "de": "Biokunststoffgranulat",
@@ -290,6 +346,14 @@
       "hu": "Nyírfa deszkák",
       "pt": "Tábuas de madeira de bétula"
     },
+    "res_birch_wood_rod": {
+      "de": "Birkenholzstab",
+      "en": "Birch Rod",
+      "nl": "Berkenhouten staaf",
+      "fr": "Tige de bouleau",
+      "hu": "Nyírfa rúd",
+      "pt": "Birch Rod"
+    },
     "res_black_dye": {
       "de": "Schwarzer Farbstoff",
       "en": "Black Dye",
@@ -304,7 +368,15 @@
       "nl": "Zwarte Aardappelen",
       "fr": "Pommes de terre noires",
       "hu": "Fekete burgonya",
-      "pt": "Batatas Pretas"
+      "pt": "Batatas pretas"
+    },
+    "res_black_rose_bouquet": {
+      "de": "Schwarzer Rosenstrauß",
+      "en": "Black Rose Bouquet",
+      "nl": "Boeket zwarte rozen",
+      "fr": "Bouquet de roses noires",
+      "hu": "Fekete rózsacsokor",
+      "pt": "Buquê de rosas negras"
     },
     "res_blanket": {
       "de": "Decke",
@@ -320,7 +392,15 @@
       "nl": "Blauw kunststofgranulaat",
       "fr": "Granulés de plastique bleu",
       "hu": "Kék műanyag granulátum",
-      "pt": "Granulado de plástico azul"
+      "pt": "Granulado plástico azul"
+    },
+    "res_board_game": {
+      "de": "Brettspiele",
+      "en": "Board games",
+      "nl": "Bordspellen",
+      "fr": "Jeux de société",
+      "hu": "Társasjátékok",
+      "pt": "Jogos de tabuleiro"
     },
     "res_bread": {
       "de": "Weizenbrote",
@@ -328,11 +408,11 @@
       "nl": "Witbroden",
       "fr": "Baguettes",
       "hu": "Fehér kenyér veknik",
-      "pt": "Pães de Forma"
+      "pt": "Pães de Trigo"
     },
     "res_bread_roll": {
       "de": "Brötchen",
-      "en": "Bread rolls",
+      "en": "Bread Rolls",
       "nl": "Broodjes",
       "fr": "Petits pains",
       "hu": "Zsemlék",
@@ -344,7 +424,7 @@
       "nl": "Pallets met appelreiniger",
       "fr": "Palettes de nettoyant à la pomme",
       "hu": "Raklapok almás tisztítószerrel",
-      "pt": "Paletes de produto de limpeza de maçã"
+      "pt": "Paletes de limpador de maçã"
     },
     "res_bulk_apple_jam": {
       "de": "Paletten mit Apfelmarmelade",
@@ -370,9 +450,17 @@
       "hu": "Tömeggyártott nyírfa székek",
       "pt": "Cadeiras de madeira de bétula produzidas em massa"
     },
+    "res_bulk_board_games": {
+      "de": "Paletten mit Brettspielen",
+      "en": "Pallets with board games",
+      "nl": "Pallets met bordspellen",
+      "fr": "Palettes de jeux de société",
+      "hu": "Raklap társasjátékokkal",
+      "pt": "Paletes com jogos de tabuleiro"
+    },
     "res_bulk_cardboard_boxes": {
       "de": "Paletten mit Pappkartons",
-      "en": "Pallets of Carboard boxes",
+      "en": "Pallets of Cardboard boxes",
       "nl": "Pallets met kartonnen dozen",
       "fr": "Palettes de boîtes en carton",
       "hu": "Raklapok kartondobozokkal",
@@ -396,11 +484,27 @@
     },
     "res_bulk_cherry_wood_sideboards": {
       "de": "Massenproduzierte Kirschholzschränke",
-      "en": "Mass produced cherry wood desks",
+      "en": "Mass Produced cherry wood desks",
       "nl": "In massa geproduceerde bureaus van kersenhout",
       "fr": "Bureaux en bois de cerisier fabriqués en série",
       "hu": "Tömeggyártású cseresznyefából készült íróasztalok",
       "pt": "Secretárias em madeira de cerejeira produzidas em série"
+    },
+    "res_bulk_childrens_beds": {
+      "de": "Massenproduziertes Kinderbett",
+      "en": "Mass-Produced Children's Bed",
+      "nl": "In massa geproduceerd kinderbed",
+      "fr": "Lit pour enfant produit en série",
+      "hu": "Sorozatgyártott gyerekágy",
+      "pt": "Mass-Produced Children's Bed"
+    },
+    "res_bulk_cloth_hangers": {
+      "de": "Massenproduzierte Kleiderbügel",
+      "en": "Mass-Produced Clothes Hangers",
+      "nl": "In massa geproduceerde kledinghangers",
+      "fr": "Cintres produits en série",
+      "hu": "Sorozatgyártott vállfák",
+      "pt": "Mass-Produced Clothes Hangers"
     },
     "res_bulk_cracker": {
       "de": "Paletten mit Crackern",
@@ -408,7 +512,7 @@
       "nl": "Pallets met crackers",
       "fr": "Palettes de crackers",
       "hu": "Raklap kekszekkel",
-      "pt": "Paletes com biscoitos"
+      "pt": "Paletes com biscoitos salgados"
     },
     "res_bulk_cups": {
       "de": "Paletten mit Bechern",
@@ -440,7 +544,7 @@
       "nl": "Pallets met diepvries aardappelpartjes",
       "fr": "Palettes de quartiers de pommes de terre surgelés",
       "hu": "Raklap fagyasztott hasábburgonyával",
-      "pt": "Paletes com batatas fritas congeladas"
+      "pt": "Paletes com batatas rústicas congeladas"
     },
     "res_bulk_hemp_chair": {
       "de": "Paletten mit Hanfstühlen",
@@ -465,6 +569,46 @@
       "fr": "Palettes avec jeans",
       "hu": "Raklap farmerekkel",
       "pt": "Paletes com calças de ganga"
+    },
+    "res_bulk_kitchen_utensils": {
+      "de": "Massenproduzierte Küchenutensilien",
+      "en": "Mass-Produced Kitchen Utensils",
+      "nl": "In massa geproduceerd keukengerei",
+      "fr": "Ustensiles de cuisine produits en série",
+      "hu": "Sorozatgyártott konyhai eszközök",
+      "pt": "Mass-Produced Kitchen Utensils"
+    },
+    "res_bulk_light_clothes": {
+      "de": "Paletten mit Sommerkleidung",
+      "en": "Pallets with summer clothes",
+      "nl": "Pallets met zomerkleding",
+      "fr": "Palettes de vêtements d'été",
+      "hu": "Raklap nyári ruhákkal",
+      "pt": "Paletes com roupas de verão"
+    },
+    "res_bulk_metal_chairs": {
+      "de": "Massenproduzierte Hocker",
+      "en": "Mass-Produced Stools",
+      "nl": "In massa geproduceerde krukken",
+      "fr": "Tabourets produits en série",
+      "hu": "Sorozatgyártott sámlik",
+      "pt": "Mass-Produced Stools"
+    },
+    "res_bulk_metal_shelves": {
+      "de": "Massenproduzierte Metallregale",
+      "en": "Mass-Produced Metal Shelves",
+      "nl": "In massa geproduceerde metalen schappen",
+      "fr": "Étagères en métal produites en série",
+      "hu": "Sorozatgyártott fémpolcok",
+      "pt": "Mass-Produced Metal Shelves"
+    },
+    "res_bulk_oak_wood_beds": {
+      "de": "Massenproduziertes Eichenholzbett",
+      "en": "Mass-Produced Oak Bed",
+      "nl": "In massa geproduceerd eikenhouten bed",
+      "fr": "Lit en chêne produit en série",
+      "hu": "Sorozatgyártott tölgyfa ágy",
+      "pt": "Mass-Produced Oak Bed"
     },
     "res_bulk_oak_wood_tables": {
       "de": "Massenproduzierte Tische aus Eichenholz",
@@ -496,7 +640,7 @@
       "nl": "Pallets met diepvries zoete friet",
       "fr": "Palettes de frites sucrées surgelées",
       "hu": "Raklap fagyasztott édesburgonya hasábbal",
-      "pt": "Paletes com batatas doces fritas congeladas"
+      "pt": "Paletes com batata-doce frita congelada"
     },
     "res_bulk_of_nacho": {
       "de": "Paletten mit Nachos",
@@ -560,7 +704,7 @@
       "nl": "Pallets met salami pizza",
       "fr": "Palettes de pizzas au salami",
       "hu": "Raklap szalámis pizzával",
-      "pt": "Paletes de pizzas de chouriço"
+      "pt": "Paletes com pizza de salame"
     },
     "res_bulk_plastic_boxes": {
       "de": "Paletten mit Kunststoffboxen",
@@ -569,6 +713,30 @@
       "fr": "Palettes de boîtes en plastique",
       "hu": "Raklapok műanyag dobozokkal",
       "pt": "Paletes de caixas plásticas"
+    },
+    "res_bulk_plastic_chairs": {
+      "de": "Paletten mit Plastikstühlen",
+      "en": "Pallets with plastic chairs",
+      "nl": "Pallets met plastic stoelen",
+      "fr": "Palettes de chaises en plastique",
+      "hu": "Raklap műanyag székekkel",
+      "pt": "Paletes com cadeiras de plástico"
+    },
+    "res_bulk_plastic_glass_tables": {
+      "de": "Paletten mit Kunststoff-Glastischen",
+      "en": "Pallets with plastic glass tables",
+      "nl": "Pallets met plastic glazen tafels",
+      "fr": "Palettes de tables en plastique et verre",
+      "hu": "Raklap műanyag üvegasztalokkal",
+      "pt": "Paletes com mesas de vidro plástico"
+    },
+    "res_bulk_plastic_toy_figurines": {
+      "de": "Paletten mit Plastikspielzeugfiguren",
+      "en": "Pallets with plastic toy figurines",
+      "nl": "Pallets met plastic speelgoedfiguren",
+      "fr": "Palettes de figurines en plastique",
+      "hu": "Raklap műanyag játékfigurákkal",
+      "pt": "Paletes com bonecos de brinquedo de plástico"
     },
     "res_bulk_popcorn": {
       "de": "Popcorn-Paletten",
@@ -584,7 +752,7 @@
       "nl": "Pallets met pretzelstengels",
       "fr": "Palettes de bâtonnets de bretzel",
       "hu": "Raklap sós pálcikákkal",
-      "pt": "Paletes com palitos de pretzel"
+      "pt": "Paletes com palitinhos de pretzel"
     },
     "res_bulk_sandals": {
       "de": "Paletten mit Sandalen",
@@ -618,6 +786,14 @@
       "hu": "Raklap sportcipőkkel",
       "pt": "Paletes com tênis"
     },
+    "res_bulk_stuffed_toys": {
+      "de": "Paletten mit Plüschtieren",
+      "en": "Pallets with stuffed toys",
+      "nl": "Pallets met knuffels",
+      "fr": "Palettes de peluches",
+      "hu": "Raklap plüssjátékokkal",
+      "pt": "Paletes com bichos de pelúcia"
+    },
     "res_bulk_table_cloth": {
       "de": "Paletten mit Tischdecken",
       "en": "Pallets of Table Cloth",
@@ -632,7 +808,7 @@
       "nl": "Pallets met afhaalbakjes",
       "fr": "Palettes de boîtes à emporter",
       "hu": "Raklapok elviteles dobozokkal",
-      "pt": "Paletes de caixas para levar"
+      "pt": "Paletes de embalagens para viagem"
     },
     "res_bulk_textile_birch_wood_chair": {
       "de": "Paletten mit gepolsterten Stühlen aus Birkenholz",
@@ -652,7 +828,7 @@
     },
     "res_bulk_textile_oak_wood_couch": {
       "de": "Paletten mit gepolsterten Sofas aus Eichenholz",
-      "en": "Pallets with Upholstered Oak Wood Couches",
+      "en": "Mass produced Upholstered Oak Wood Couches",
       "nl": "Pallets met gestoffeerde banken van eikenhout",
       "fr": "Palettes avec canapés rembourrés en chêne",
       "hu": "Raklapok kárpitozott tölgyfa kanapékkal",
@@ -664,7 +840,55 @@
       "nl": "Pallets met toiletpapier",
       "fr": "Palettes de papier toilette",
       "hu": "Raklapok WC-papírral",
-      "pt": "Paletes de papel higiénico"
+      "pt": "Paletes de papel higiênico"
+    },
+    "res_bulk_wood_bowls": {
+      "de": "Massenproduzierte Holzschüsseln",
+      "en": "Mass-Produced Wooden Bowls",
+      "nl": "In massa geproduceerde houten kommen",
+      "fr": "Bols en bois produits en série",
+      "hu": "Sorozatgyártott fatálak",
+      "pt": "Mass-Produced Wooden Bowls"
+    },
+    "res_bulk_wooden_balance_bikes": {
+      "de": "Paletten mit Holzlaufrädern",
+      "en": "Pallets with wooden balance bikes",
+      "nl": "Pallets met houten loopfietsen",
+      "fr": "Palettes de draisiennes en bois",
+      "hu": "Raklap fa futóbiciklikkel",
+      "pt": "Paletes com bicicletas de equilíbrio de madeira"
+    },
+    "res_bulk_wooden_cabinets": {
+      "de": "Paletten mit Holzschränken",
+      "en": "Pallets with wooden cabinets",
+      "nl": "Pallets met houten kasten",
+      "fr": "Palettes d'armoires en bois",
+      "hu": "Raklap fa szekrényekkel",
+      "pt": "Paletes com armários de madeira"
+    },
+    "res_bulk_wooden_spinning_tops": {
+      "de": "Paletten mit Holzkreiseln",
+      "en": "Pallets with wooden spinning tops",
+      "nl": "Pallets met houten tolletjes",
+      "fr": "Palettes de toupies en bois",
+      "hu": "Raklap fa pörgettyűkkel",
+      "pt": "Paletes com piões de madeira"
+    },
+    "res_bulk_wooden_tables": {
+      "de": "Paletten mit Holztischen",
+      "en": "Pallets with wooden tables",
+      "nl": "Pallets met houten tafels",
+      "fr": "Palettes de tables en bois",
+      "hu": "Raklap fa asztalokkal",
+      "pt": "Paletes com mesas de madeira"
+    },
+    "res_bulk_wooden_toy_cars": {
+      "de": "Paletten mit Holzspielzeugautos",
+      "en": "Pallets with wooden toy cars",
+      "nl": "Pallets met houten speelgoedauto's",
+      "fr": "Palettes de voitures jouets en bois",
+      "hu": "Raklap fa játékautókkal",
+      "pt": "Paletes com carrinhos de brinquedo de madeira"
     },
     "res_car_bumper": {
       "de": "Autostoßstange",
@@ -672,7 +896,7 @@
       "nl": "Autobumper",
       "fr": "Pare-chocs de voiture",
       "hu": "Autólökhárító",
-      "pt": "Para-choques de automóvel"
+      "pt": "Para-choque automotivo"
     },
     "res_car_replacement_parts": {
       "de": "Autoersatzteile",
@@ -680,7 +904,7 @@
       "nl": "Auto-onderdelen",
       "fr": "Pièces de rechange automobiles",
       "hu": "Autóalkatrészek",
-      "pt": "Peças de substituição para automóveis"
+      "pt": "Peças de reposição automotivas"
     },
     "res_car_sidepanel": {
       "de": "Autoseitenteil",
@@ -688,19 +912,43 @@
       "nl": "Zijpaneel voor auto",
       "fr": "Panneau latéral de voiture",
       "hu": "Autó oldalpanele",
-      "pt": "Painel lateral de automóvel"
+      "pt": "Painel lateral automotivo"
     },
     "res_car_upholstering": {
       "de": "Autopolsterung",
-      "en": "Car Uphoslterung",
+      "en": "Car Upholstering",
       "nl": "Autobekleding",
       "fr": "Sellerie automobile",
       "hu": "Autókárpit",
-      "pt": "Estofos automóveis"
+      "pt": "Estofamento automotivo"
+    },
+    "res_caramel_apple": {
+      "de": "Karamellisierter Apfel",
+      "en": "Caramelized Apple",
+      "nl": "Gekaramelliseerde appel",
+      "fr": "Pomme caramélisée",
+      "hu": "Karamellizált alma",
+      "pt": "Maçã caramelizada"
+    },
+    "res_card_board": {
+      "de": "Kartonage",
+      "en": "Card board",
+      "nl": "Karton",
+      "fr": "Carton",
+      "hu": "Kartondoboz",
+      "pt": "Papelão"
+    },
+    "res_card_game": {
+      "de": "Kartenspiele",
+      "en": "Card Games",
+      "nl": "Kaartspellen",
+      "fr": "Jeux de cartes",
+      "hu": "Kártyajátékok",
+      "pt": "Jogos de cartas"
     },
     "res_cardboard": {
       "de": "Pappe",
-      "en": "Carboard",
+      "en": "Cardboard",
       "nl": "Karton",
       "fr": "Carton",
       "hu": "Karton",
@@ -713,6 +961,14 @@
       "fr": "Boîte en carton",
       "hu": "Kartondoboz",
       "pt": "Caixa de papelão"
+    },
+    "res_carved_pumpkin": {
+      "de": "Geschnitzter Kürbis",
+      "en": "Carved Pumpkin",
+      "nl": "Uitgesneden pompoen",
+      "fr": "Citrouille sculptée",
+      "hu": "Faragott tök",
+      "pt": "Abóbora esculpida"
     },
     "res_cherries": {
       "de": "Kirschen",
@@ -755,12 +1011,12 @@
       "pt": "Mesa de madeira de cerejeira"
     },
     "res_cherry_veneer": {
-      "de": "Kirschholzfurnierbretter",
-      "en": "Cherry Veneer Planks",
-      "nl": "Kersen fineerplanken",
-      "fr": "Planches de placage de cerisier",
-      "hu": "Cseresznye furnér deszkák",
-      "pt": "Tábuas de folheado de cerejeira"
+      "de": "Kirschfurnier",
+      "en": "Cherry Veneer",
+      "nl": "Kersenhoutfineer",
+      "fr": "Veneir de cerisier",
+      "hu": "Cseresznye faforgács",
+      "pt": "Folheado de Cereja"
     },
     "res_cherry_veneer_planks": {
       "de": "Kirschholzfurnierbretter",
@@ -810,6 +1066,46 @@
       "hu": "Csirkeszárnyak",
       "pt": "Asas de frango"
     },
+    "res_childrens_bed": {
+      "de": "Kinderbett",
+      "en": "Childrens Bed",
+      "nl": "Kinderbed",
+      "fr": "Lit pour enfant",
+      "hu": "Gyerekágy",
+      "pt": "Cama infantil"
+    },
+    "res_christmas_cacao": {
+      "de": "Weihnachtskakao",
+      "en": "Christmas Cacao",
+      "nl": "Kerstcacao",
+      "fr": "Cacao de Noël",
+      "hu": "Karácsonyi kakaó",
+      "pt": "Cacau de Natal"
+    },
+    "res_christmas_candy": {
+      "de": "Weihnachtssüßigkeiten",
+      "en": "Christmas Candy",
+      "nl": "Kerstsnoep",
+      "fr": "Bonbons de Noël",
+      "hu": "Karácsonyi édesség",
+      "pt": "Doces de Natal"
+    },
+    "res_christmas_chocolate": {
+      "de": "Weihnachtsschokolade",
+      "en": "Christmas Chocolate",
+      "nl": "Kerstchocolade",
+      "fr": "Chocolat de Noël",
+      "hu": "Karácsonyi csokoládé",
+      "pt": "Chocolate de Natal"
+    },
+    "res_christmas_cookies": {
+      "de": "Weihnachtsplätzchen",
+      "en": "Christmas Cookies",
+      "nl": "Kerstkoekjes",
+      "fr": "Biscuits de Noël",
+      "hu": "Karácsonyi sütemények",
+      "pt": "Biscoitos de Natal"
+    },
     "res_christmas_cookies_1": {
       "de": "Lebkuchen",
       "en": "Gingerbread Cookies",
@@ -824,7 +1120,7 @@
       "nl": "Kletskoppen",
       "fr": "Bredele",
       "hu": "Karácsonyi stollen",
-      "pt": "Bolinhos doces"
+      "pt": "Biscoitos de amêndoa"
     },
     "res_christmas_cookies_3": {
       "de": "Stollen",
@@ -832,7 +1128,207 @@
       "nl": "Kerstkoekjes",
       "fr": "Sablés de Noël",
       "hu": "Vajas keksz",
-      "pt": "Biscoitos de Natal"
+      "pt": "Biscoitos de chocolate"
+    },
+    "res_christmas_flour": {
+      "de": "Weihnachtsmehl",
+      "en": "Christmas Flour",
+      "nl": "Kerstmeel",
+      "fr": "Farine de Noël",
+      "hu": "Karácsonyi liszt",
+      "pt": "Farinha de Natal"
+    },
+    "res_christmas_green_gift": {
+      "de": "Grünes Weihnachtsgeschenk",
+      "en": "Green Christmas Gift",
+      "nl": "Groen kerstcadeau",
+      "fr": "Cadeau de Noël vert",
+      "hu": "Zöld karácsonyi ajándék",
+      "pt": "Presente de Natal verde"
+    },
+    "res_christmas_green_gift_packaging": {
+      "de": "Grüne Geschenkverpackung",
+      "en": "Green Gift Packaging",
+      "nl": "Groene cadeauverpakking",
+      "fr": "Emballage cadeau vert",
+      "hu": "Zöld ajándékcsomagolás",
+      "pt": "Embalagem de presente verde"
+    },
+    "res_christmas_jersey": {
+      "de": "Weihnachtstrikot",
+      "en": "Christmas Jersey",
+      "nl": "Kerstshirt",
+      "fr": "Maillot de Noël",
+      "hu": "Karácsonyi mez",
+      "pt": "Camisa de Natal"
+    },
+    "res_christmas_metal_parts": {
+      "de": "Weihnachts-Metallteile",
+      "en": "Christmas Metal Parts",
+      "nl": "Metalen kerstonderdelen",
+      "fr": "Pièces métalliques de Noël",
+      "hu": "Karácsonyi fémalkatrészek",
+      "pt": "Peças metálicas de Natal"
+    },
+    "res_christmas_metal_toy_parts": {
+      "de": "Weihnachts-Metallspielzeugteile",
+      "en": "Christmas Metal Toy Parts",
+      "nl": "Metalen onderdelen voor kerstspeelgoed",
+      "fr": "Pièces de jouets en métal de Noël",
+      "hu": "Karácsonyi fémjátékalkatrészek",
+      "pt": "Peças de brinquedos de metal de Natal"
+    },
+    "res_christmas_metal_toy_ship": {
+      "de": "Weihnachtsspielzeugschiff",
+      "en": "Christmas Toy Ship",
+      "nl": "Kerstspeelgoedboot",
+      "fr": "Bateau jouet de Noël",
+      "hu": "Karácsonyi játékhajó",
+      "pt": "Navio de brinquedo de Natal"
+    },
+    "res_christmas_red_gift": {
+      "de": "Rotes Weihnachtsgeschenk",
+      "en": "Red Christmas Gift",
+      "nl": "Rood kerstcadeau",
+      "fr": "Cadeau de Noël rouge",
+      "hu": "Piros karácsonyi ajándék",
+      "pt": "Presente de Natal vermelho"
+    },
+    "res_christmas_red_gift_packaging": {
+      "de": "Rote Geschenkverpackung",
+      "en": "Red Gift Packaging",
+      "nl": "Rode cadeauverpakking",
+      "fr": "Emballage cadeau rouge",
+      "hu": "Piros ajándékcsomagolás",
+      "pt": "Embalagem de presente vermelha"
+    },
+    "res_christmas_reindeer_wool": {
+      "de": "Rentierwolle",
+      "en": "Reindeer Wool",
+      "nl": "Rendierwol",
+      "fr": "Laine de renne",
+      "hu": "Rénszarvasgyapjú",
+      "pt": "Lã de rena"
+    },
+    "res_christmas_scarf": {
+      "de": "Weihnachtsschal",
+      "en": "Christmas Scarf",
+      "nl": "Kerstsjaal",
+      "fr": "Écharpe de Noël",
+      "hu": "Karácsonyi sál",
+      "pt": "Cachecol de Natal"
+    },
+    "res_christmas_socks": {
+      "de": "Weihnachtssocken",
+      "en": "Christmas Socks",
+      "nl": "Kerstsokken",
+      "fr": "Chaussettes de Noël",
+      "hu": "Karácsonyi zokni",
+      "pt": "Meias de Natal"
+    },
+    "res_christmas_stuffed_toy": {
+      "de": "Weihnachts-Teddybär",
+      "en": "Christmas Teddy Bear",
+      "nl": "Kerstteddybeer",
+      "fr": "Ours en peluche de Noël",
+      "hu": "Karácsonyi plüssmackó",
+      "pt": "Ursinho de pelúcia de Natal"
+    },
+    "res_christmas_sugar": {
+      "de": "Weihnachtszucker",
+      "en": "Christmas Sugar",
+      "nl": "Kerstsuiker",
+      "fr": "Sucre de Noël",
+      "hu": "Karácsonyi cukor",
+      "pt": "Açúcar de Natal"
+    },
+    "res_christmas_white_gift": {
+      "de": "Weißes Weihnachtsgeschenk",
+      "en": "White Christmas Gift",
+      "nl": "Wit kerstcadeau",
+      "fr": "Cadeau de Noël blanc",
+      "hu": "Fehér karácsonyi ajándék",
+      "pt": "Presente de Natal branco"
+    },
+    "res_christmas_white_gift_packaging": {
+      "de": "Weiße Geschenkverpackung",
+      "en": "White Gift Packaging",
+      "nl": "Witte cadeauverpakking",
+      "fr": "Emballage cadeau blanc",
+      "hu": "Fehér ajándékcsomagolás",
+      "pt": "Embalagem de presente branca"
+    },
+    "res_christmas_wood_parts": {
+      "de": "Weihnachts-Holzteile",
+      "en": "Christmas Wooden Parts",
+      "nl": "Houten kerstonderdelen",
+      "fr": "Pièces en bois de Noël",
+      "hu": "Karácsonyi faalkatrészek",
+      "pt": "Peças de madeira de Natal"
+    },
+    "res_christmas_wooden_toy_parts": {
+      "de": "Weihnachts-Holzspielzeugteile",
+      "en": "Christmas Wooden Toy Parts",
+      "nl": "Houten onderdelen voor kerstspeelgoed",
+      "fr": "Pièces de jouets en bois de Noël",
+      "hu": "Karácsonyi fajátékalkatrészek",
+      "pt": "Peças de brinquedos de madeira de Natal"
+    },
+    "res_christmas_wooden_toy_train": {
+      "de": "Weihnachtsspielzeugeisenbahn",
+      "en": "Christmas Toy Train",
+      "nl": "Kerstspeelgoedtrein",
+      "fr": "Train jouet de Noël",
+      "hu": "Karácsonyi játékvonat",
+      "pt": "Trem de brinquedo de Natal"
+    },
+    "res_christmas_wrapping_paper": {
+      "de": "Weihnachts-Geschenkpapier",
+      "en": "Christmas Wrapping Paper",
+      "nl": "Kerstcadeaupapier",
+      "fr": "Papier cadeau de Noël",
+      "hu": "Karácsonyi csomagolópapír",
+      "pt": "Papel de presente de Natal"
+    },
+    "res_christmas_yarn": {
+      "de": "Rentiergarn",
+      "en": "Reindeer Yarn",
+      "nl": "Rendiergaren",
+      "fr": "Fil de laine de renne",
+      "hu": "Rénszarvasfonal",
+      "pt": "Fio de lã de rena"
+    },
+    "res_cloth_hanger": {
+      "de": "Kleiderbügel",
+      "en": "Clothes Hanger",
+      "nl": "Kledinghanger",
+      "fr": "Cintre",
+      "hu": "Vállfa",
+      "pt": "Clothes Hanger"
+    },
+    "res_control_chip": {
+      "de": "Steuerchip",
+      "en": "Control Chip",
+      "nl": "Besturingschip",
+      "fr": "Puce de commande",
+      "hu": "Vezérlőchip",
+      "pt": "Chip de controle"
+    },
+    "res_copper_bar": {
+      "de": "Kupferbarren",
+      "en": "Copper Bar",
+      "nl": "Koperstaaf",
+      "fr": "Lingot de cuivre",
+      "hu": "Réztömb",
+      "pt": "Lingote de cobre"
+    },
+    "res_copper_ore": {
+      "de": "Kupfererz",
+      "en": "Copper Ore",
+      "nl": "Kopererts",
+      "fr": "Minerai de cuivre",
+      "hu": "Rézérc",
+      "pt": "Minério de cobre"
     },
     "res_corn": {
       "de": "Mais",
@@ -874,6 +1370,14 @@
       "hu": "Pamut ruhák",
       "pt": "Roupas de algodão"
     },
+    "res_cotton_fabric": {
+      "de": "Baumwollstoffe",
+      "en": "Cotton fabrics",
+      "nl": "Katoenen stoffen",
+      "fr": "Tissus de coton",
+      "hu": "Pamut szövetek",
+      "pt": "Tecidos de algodão"
+    },
     "res_cotton_hats": {
       "de": "Baumwollmützen",
       "en": "Cotton Hats",
@@ -913,6 +1417,14 @@
       "fr": "Gobelets",
       "hu": "Poharak",
       "pt": "Copos"
+    },
+    "res_cutting_board": {
+      "de": "Holzschneidebrett",
+      "en": "Wooden Cutting Board",
+      "nl": "Houten snijplank",
+      "fr": "Planche à découper en bois",
+      "hu": "Fa vágódeszka",
+      "pt": "Wooden Cutting Board"
     },
     "res_dish_towel": {
       "de": "Geschirrtuch",
@@ -956,7 +1468,7 @@
     },
     "res_euro_pallet": {
       "de": "Holzpalette",
-      "en": "Wodden pallet",
+      "en": "Wooden pallet",
       "nl": "Houten pallet",
       "fr": "Palette en bois",
       "hu": "Fa raklap",
@@ -1026,6 +1538,62 @@
       "hu": "Kerti kiegészítők",
       "pt": "Acessórios de jardim"
     },
+    "res_garden_fork": {
+      "de": "Gartenharke",
+      "en": "Garden Fork",
+      "nl": "Tuinvork",
+      "fr": "Fourche de jardin",
+      "hu": "Kerti villa",
+      "pt": "Garden Fork"
+    },
+    "res_ghost_costume": {
+      "de": "Geisterkostüm",
+      "en": "Ghost Costume",
+      "nl": "Geestenkostuum",
+      "fr": "Costume de fantôme",
+      "hu": "Szellemjelmez",
+      "pt": "Fantasia de fantasma"
+    },
+    "res_glass_bottle": {
+      "de": "Glasflaschen",
+      "en": "Glass Bottles",
+      "nl": "Glazen flessen",
+      "fr": "Bouteilles en verre",
+      "hu": "Üvegpalackok",
+      "pt": "Garrafas de vidro"
+    },
+    "res_halloween_cookies": {
+      "de": "Halloween-Plätzchen",
+      "en": "Halloween Cookies",
+      "nl": "Halloweenkoekjes",
+      "fr": "Biscuits d’Halloween",
+      "hu": "Halloween-sütik",
+      "pt": "Biscoitos de Halloween"
+    },
+    "res_halloween_nachos": {
+      "de": "Halloween-Nachos",
+      "en": "Halloween Nachos",
+      "nl": "Halloweennacho's",
+      "fr": "Nachos d’Halloween",
+      "hu": "Halloweeni nachos",
+      "pt": "Nachos de Halloween"
+    },
+    "res_halloween_scarecrow": {
+      "de": "Halloween-Vogelscheuche",
+      "en": "Halloween Scarecrow",
+      "nl": "Halloween-vogelverschrikker",
+      "fr": "Épouvantail d’Halloween",
+      "hu": "Halloweeni madárijesztő",
+      "pt": "Espantalho de Halloween"
+    },
+    "res_halloween_snack_mix": {
+      "de": "Halloween-Snackmix",
+      "en": "Halloween Snack Mix",
+      "nl": "Halloween-snackmix",
+      "fr": "Mélange de snacks d’Halloween",
+      "hu": "Halloweeni snackmix",
+      "pt": "Mix de lanches de Halloween"
+    },
     "res_ham": {
       "de": "Schinken",
       "en": "Ham",
@@ -1056,7 +1624,7 @@
       "nl": "Hennepcomposietvezel",
       "fr": "Fibre composite de chanvre",
       "hu": "Kenderkompozit-szál",
-      "pt": "Fibra compósita de cânhamo"
+      "pt": "Fibra composta de cânhamo"
     },
     "res_hemp_fabric": {
       "de": "Hanfstoffe",
@@ -1098,6 +1666,22 @@
       "hu": "Kender fonalak",
       "pt": "Fios de cânhamo"
     },
+    "res_hydroflouric_acid": {
+      "de": "Flusssäure",
+      "en": "Hydroflouric Acid",
+      "nl": "Fluorwaterstofzuur",
+      "fr": "Acide fluorhydrique",
+      "hu": "Hidrogén-fluorid-oldat",
+      "pt": "Ácido fluorídrico"
+    },
+    "res_indigo_clothes": {
+      "de": "Indigo-farbene Kleidung",
+      "en": "Indigo clothes",
+      "nl": "Indigokleding",
+      "fr": "Vêtements en indigo",
+      "hu": "Indigó ruhák",
+      "pt": "Roupas de índigo"
+    },
     "res_indigo_dye": {
       "de": "Blauer Farbstoff",
       "en": "Blue dye",
@@ -1112,7 +1696,7 @@
       "nl": "Jeans Stoffen",
       "fr": "Tissus pour jeans",
       "hu": "Farmer szövetek",
-      "pt": "Tecido de ganga"
+      "pt": "Tecido de jeans"
     },
     "res_jeans_trousers": {
       "de": "Jeans",
@@ -1137,6 +1721,22 @@
       "fr": "Ketchup",
       "hu": "Ketchup",
       "pt": "Ketchup"
+    },
+    "res_kitchen_tray": {
+      "de": "Küchentablett",
+      "en": "Kitchen Tray",
+      "nl": "Keukendienblad",
+      "fr": "Plateau de cuisine",
+      "hu": "Konyhai tálca",
+      "pt": "Kitchen Tray"
+    },
+    "res_kitchen_utensils": {
+      "de": "Küchenutensilien",
+      "en": "Kitchen Utensils",
+      "nl": "Keukengerei",
+      "fr": "Ustensiles de cuisine",
+      "hu": "Konyhai eszközök",
+      "pt": "Kitchen Utensils"
     },
     "res_meat": {
       "de": "Fleisch",
@@ -1170,6 +1770,22 @@
       "hu": "Merinó gyapjú fonal",
       "pt": "Fio de lã merino"
     },
+    "res_metal_chair": {
+      "de": "Hocker",
+      "en": "Stool",
+      "nl": "Kruk",
+      "fr": "Tabouret",
+      "hu": "Sámli",
+      "pt": "Stool"
+    },
+    "res_metal_shelf": {
+      "de": "Metallregal",
+      "en": "Metal Shelf",
+      "nl": "Metalen schap",
+      "fr": "Étagère en métal",
+      "hu": "Fémpolc",
+      "pt": "Metal Shelf"
+    },
     "res_metal_supports": {
       "de": "Metallstützen",
       "en": "Metal supports",
@@ -1184,7 +1800,7 @@
       "nl": "Gemengde friet",
       "fr": "Frites mixtes",
       "hu": "Vegyes sült krumpli",
-      "pt": "Batatas fritas mistas"
+      "pt": "Fritas mistas"
     },
     "res_nacho": {
       "de": "Nachos",
@@ -1218,6 +1834,14 @@
       "hu": "Tölgy furnér deszkák",
       "pt": "Tábuas de folheado de carvalho"
     },
+    "res_oak_wood_bed": {
+      "de": "Eichenbett",
+      "en": "Oak Bed",
+      "nl": "Eikenhouten bed",
+      "fr": "Lit en chêne",
+      "hu": "Tölgyfa ágy",
+      "pt": "Cama de carvalho"
+    },
     "res_oak_wood_couch": {
       "de": "Sofa aus Eichenholz",
       "en": "Oak Couch",
@@ -1241,6 +1865,14 @@
       "fr": "Planches de bois de chêne",
       "hu": "Tölgyfa deszkák",
       "pt": "Tábuas de madeira de carvalho"
+    },
+    "res_oak_wood_rod": {
+      "de": "Eichenholzstab",
+      "en": "Oak Rod",
+      "nl": "Eikenhouten staaf",
+      "fr": "Tige de chêne",
+      "hu": "Tölgyfa rúd",
+      "pt": "Oak Rod"
     },
     "res_paprika": {
       "de": "Paprikas",
@@ -1290,13 +1922,21 @@
       "hu": "Párnák",
       "pt": "Travesseiros"
     },
+    "res_piranha_solution": {
+      "de": "Piranha-Lösung",
+      "en": "Piranha Solution",
+      "nl": "Piranha-oplossing",
+      "fr": "Solution piranha",
+      "hu": "Piranhaoldat",
+      "pt": "Solução piranha"
+    },
     "res_pizza": {
       "de": "Salamipizzen",
       "en": "Salami pizzas",
       "nl": "Salami pizza's",
       "fr": "Pizzas au salami",
       "hu": "Szalámis pizzák",
-      "pt": "Pizzas de Chouriço"
+      "pt": "Pizzas de salame"
     },
     "res_pizza_ham": {
       "de": "Schinkenpizzen",
@@ -1322,6 +1962,14 @@
       "hu": "Műanyag dobozok",
       "pt": "Caixas plásticas"
     },
+    "res_plastic_chair": {
+      "de": "Kunststoffstühle",
+      "en": "Plastic Chairs",
+      "nl": "Plastic stoelen",
+      "fr": "Chaises en plastique",
+      "hu": "Műanyag székek",
+      "pt": "Cadeiras plásticas"
+    },
     "res_plastic_coated_hose": {
       "de": "Kunststoffschlauch",
       "en": "Plastic hose",
@@ -1338,13 +1986,69 @@
       "hu": "3D műanyag filament",
       "pt": "Filamento 3D de plástico"
     },
+    "res_plastic_glass_table": {
+      "de": "Kunststoffglastische",
+      "en": "Plastic glass tables",
+      "nl": "Plastic glazen tafels",
+      "fr": "Tables en plastique et verre",
+      "hu": "Műanyag üvegasztalok",
+      "pt": "Mesas de vidro e plástico"
+    },
+    "res_plastic_granulat": {
+      "de": "Kunststoff-Granulat",
+      "en": "Plastic Granulat",
+      "nl": "Kunststof Granulaat",
+      "fr": "Granulat de plastique",
+      "hu": "Műanyag granulátum",
+      "pt": "Granulado plástico"
+    },
     "res_plastic_granules": {
       "de": "Kunststoffgranulat",
       "en": "Plastic Granules",
       "nl": "Kunststofgranulaat",
       "fr": "Granulés de plastique",
       "hu": "Műanyag granulátum",
-      "pt": "Granulado de plástico"
+      "pt": "Granulado plástico"
+    },
+    "res_plastic_toy_airplane": {
+      "de": "Plastik-Spielzeug-Flugzeuge",
+      "en": "Plastic toy airplanes",
+      "nl": "Plastic speelgoedvliegtuigen",
+      "fr": "Avions jouets en plastique",
+      "hu": "Műanyag játék repülők",
+      "pt": "Aviõezinhos de brinquedo de plástico"
+    },
+    "res_plastic_toy_figurine": {
+      "de": "Plastik-Spielzeugfiguren",
+      "en": "Plastic toy figurines",
+      "nl": "Plastic speelgoedfiguren",
+      "fr": "Figurines jouets en plastique",
+      "hu": "Műanyag játék figurák",
+      "pt": "Figuras de brinquedo de plástico"
+    },
+    "res_plastics": {
+      "de": "Plastik",
+      "en": "Plastic",
+      "nl": "Plastic",
+      "fr": "Plastique",
+      "hu": "Műanyag",
+      "pt": "Plástico"
+    },
+    "res_plate_glass": {
+      "de": "Flachglas",
+      "en": "Plate glass",
+      "nl": "Vensterglas",
+      "fr": "Verre plat",
+      "hu": "Síküveg",
+      "pt": "Vidro plano"
+    },
+    "res_plywood_panel": {
+      "de": "Sperrholzplatten",
+      "en": "Plywood panels",
+      "nl": "Multiplex panelen",
+      "fr": "Panneaux de contreplaqué",
+      "hu": "Rétegelt lemez panelek",
+      "pt": "Painéis de compensado"
     },
     "res_popcorn": {
       "de": "Popcorn",
@@ -1368,7 +2072,15 @@
       "nl": "Aardappelchips",
       "fr": "Chips de pommes de terre",
       "hu": "Burgonyachips",
-      "pt": "Batatas chips"
+      "pt": "Chips de batata"
+    },
+    "res_power_chip": {
+      "de": "Leistungschip",
+      "en": "Power Chip",
+      "nl": "Vermogenschip",
+      "fr": "Puce de puissance",
+      "hu": "Teljesítménychip",
+      "pt": "Chip de potência"
     },
     "res_pressed_wood_planks": {
       "de": "Pressholzbretter",
@@ -1386,6 +2098,38 @@
       "hu": "Ropirudak",
       "pt": "Palitos de pretzel"
     },
+    "res_pumpkin": {
+      "de": "Kürbis",
+      "en": "Pumpkin",
+      "nl": "Pompoen",
+      "fr": "Citrouille",
+      "hu": "Tök",
+      "pt": "Abóbora"
+    },
+    "res_pumpkin_pie": {
+      "de": "Kürbiskuchen",
+      "en": "Pumpkin Pie",
+      "nl": "Pompoentaart",
+      "fr": "Tarte à la citrouille",
+      "hu": "Sütőtökpite",
+      "pt": "Torta de abóbora"
+    },
+    "res_puzzle": {
+      "de": "Puzzles",
+      "en": "Puzzles",
+      "nl": "Puzzels",
+      "fr": "Puzzles",
+      "hu": "Kirakók",
+      "pt": "Quebra-cabeças"
+    },
+    "res_quartz_sand": {
+      "de": "Quarzsand",
+      "en": "Quartz sand",
+      "nl": "Kwartszand",
+      "fr": "Sable de quartz",
+      "hu": "Kvarc homok",
+      "pt": "Areia de quartzo"
+    },
     "res_recovered_fiber": {
       "de": "Rückgewonnene Faser",
       "en": "Recovered Fiber",
@@ -1396,7 +2140,7 @@
     },
     "res_recovered_metal": {
       "de": "Metallschrott",
-      "en": "Metals Scraps",
+      "en": "Metal Scraps",
       "nl": "Metaalschroot",
       "fr": "Ferraille",
       "hu": "Fémhulladék",
@@ -1440,7 +2184,7 @@
       "nl": "Salami",
       "fr": "Saucisson",
       "hu": "Szalámi",
-      "pt": "Chouriços"
+      "pt": "Salame"
     },
     "res_sandals": {
       "de": "Sandalen",
@@ -1449,6 +2193,30 @@
       "fr": "Sandales",
       "hu": "Szandálok",
       "pt": "Sandálias"
+    },
+    "res_semi_conductor": {
+      "de": "Halbleiter",
+      "en": "Semi Conductor",
+      "nl": "Halfgeleider",
+      "fr": "Semi-conducteur",
+      "hu": "Félvezető",
+      "pt": "Semicondutor"
+    },
+    "res_sensory_chip": {
+      "de": "Sensorchip",
+      "en": "Sensory Chip",
+      "nl": "Sensorchip",
+      "fr": "Puce de capteur",
+      "hu": "Szenzorchip",
+      "pt": "Chip sensor"
+    },
+    "res_silicon_ore": {
+      "de": "Siliziumerz",
+      "en": "Silicon ore",
+      "nl": "Siliciumerts",
+      "fr": "Minerai de silicium",
+      "hu": "Szilíciumérc",
+      "pt": "Minério de silício"
     },
     "res_slippers": {
       "de": "Turnschuhe",
@@ -1482,6 +2250,14 @@
       "hu": "Hangszigetelő panelek",
       "pt": "Painéis de isolamento acústico"
     },
+    "res_spinning_top": {
+      "de": "Holzkreisel",
+      "en": "Wooden Spinning Tops",
+      "nl": "Houten tollen",
+      "fr": "Toupies en bois",
+      "hu": "Fa pörgettyűk",
+      "pt": "Pião de madeira"
+    },
     "res_steel_wire": {
       "de": "Stahldraht",
       "en": "Steel wire",
@@ -1505,6 +2281,14 @@
       "fr": "Chapeaux de paille",
       "hu": "Szalmakalapok",
       "pt": "Chapéus de palha"
+    },
+    "res_stuffed_toy": {
+      "de": "Plüschtiere",
+      "en": "Stuffed Toys",
+      "nl": "Knuffels",
+      "fr": "Peluches",
+      "hu": "Plüssjátékok",
+      "pt": "Bichos de pelúcia"
     },
     "res_sunflower": {
       "de": "Sonnenblumen",
@@ -1536,7 +2320,7 @@
       "nl": "Afhaalbakjes",
       "fr": "Boîtes à emporter",
       "hu": "Elviteles dobozok",
-      "pt": "Caixas para levar"
+      "pt": "Embalagens para viagem"
     },
     "res_textile_felt": {
       "de": "Filz",
@@ -1594,6 +2378,406 @@
       "hu": "Cilinderek",
       "pt": "Cartolas"
     },
+    "res_toys": {
+      "de": "Spielzeuge",
+      "en": "Toys",
+      "nl": "Speelgoed",
+      "fr": "Jouets",
+      "hu": "Játékok",
+      "pt": "Brinquedos"
+    },
+    "res_tree_resin": {
+      "de": "Baumharz",
+      "en": "Tree Resin",
+      "nl": "Boomhars",
+      "fr": "Résine d'arbre",
+      "hu": "Fagyanta",
+      "pt": "Resina de árvore"
+    },
+    "res_tricot_ar": {
+      "de": "Argentinisches Fußballtrikot",
+      "en": "Argentinian Football Jersey",
+      "nl": "Argentinië Voetbal Jersey",
+      "fr": "Maillot de football de l'Argentine",
+      "hu": "Argentína futballmeze",
+      "pt": "Camisola de futebol da Argentina"
+    },
+    "res_tricot_at": {
+      "de": "Österreichisches Fußballtrikot",
+      "en": "Austrian Football Jersey",
+      "nl": "Oostenrijkse voetbaltrui",
+      "fr": "Maillot de football autrichien",
+      "hu": "Osztrák futball mez",
+      "pt": "Camisola de futebol austríaca"
+    },
+    "res_tricot_au": {
+      "de": "Australisches Fußballtrikot",
+      "en": "Australian Football Jersey",
+      "nl": "Australische voetbaltrui",
+      "fr": "Maillot de football australien",
+      "hu": "Ausztrál foci mez",
+      "pt": "Camisola de futebol australiana"
+    },
+    "res_tricot_ba": {
+      "de": "Bosnisches Fußballtrikot",
+      "en": "Bosnian Football Jersey",
+      "nl": "Bosnische voetbaltrui",
+      "fr": "Maillot de foot bosniaque",
+      "hu": "Bosnyák futball mez",
+      "pt": "Camisola de futebol da Bósnia"
+    },
+    "res_tricot_be": {
+      "de": "Belgisches Fußballtrikot",
+      "en": "Belgian Football Jersey",
+      "nl": "Belgische voetbaltrui",
+      "fr": "Maillot de football belge",
+      "hu": "Belga futball mez",
+      "pt": "Camisola de futebol belga"
+    },
+    "res_tricot_br": {
+      "de": "Brasilianisches Fußballtrikot",
+      "en": "Brazilian Football Jersey",
+      "nl": "Braziliaanse voetbaltrui",
+      "fr": "Maillot de football brésilien",
+      "hu": "Brazíliai futball mez",
+      "pt": "Camisola de futebol brasileira"
+    },
+    "res_tricot_ca": {
+      "de": "Kanadisches Fußballtrikot",
+      "en": "Canadian Football Jersey",
+      "nl": "Canadese voetbaltrui",
+      "fr": "Maillot de football canadien",
+      "hu": "Kanadai futball mez",
+      "pt": "Camisola de futebol canadiana"
+    },
+    "res_tricot_cd": {
+      "de": "DR Kongo Fußballtrikot",
+      "en": "DR Congo Football Jersey",
+      "nl": "Voetbaltrui DR Congo",
+      "fr": "Maillot de football de la RD Congo",
+      "hu": "DR Kongó focimez",
+      "pt": "Camisola de futebol da RD Congo"
+    },
+    "res_tricot_ch": {
+      "de": "Schweiz Fußball Trikot",
+      "en": "Switzerland Football Jersey",
+      "nl": "Zwitserland Voetbaltrui",
+      "fr": "Maillot de football de la Suisse",
+      "hu": "Svájc Soccer Jersey",
+      "pt": "Camisola de futebol da Suíça"
+    },
+    "res_tricot_ci": {
+      "de": "Elfenbeinküsten Fußballtrikot",
+      "en": "Côte d'Ivoire Football Jersey",
+      "nl": "Ivoorkust Voetbal Jersey",
+      "fr": "Maillot de football de la Côte d'Ivoire",
+      "hu": "Elefántcsontpart Soccer Jersey",
+      "pt": "Camisola de futebol da Costa do Marfim"
+    },
+    "res_tricot_co": {
+      "de": "Kolumbianisches Fußballtrikot",
+      "en": "Colombian Football Jersey",
+      "nl": "Colombiaanse voetbaltrui",
+      "fr": "Maillot de football colombien",
+      "hu": "Kolumbiai futball mez",
+      "pt": "Camisola de futebol colombiana"
+    },
+    "res_tricot_cv": {
+      "de": "Kapverdisches Fußballtrikot",
+      "en": "Cape Verdian Football Jersey",
+      "nl": "Kaapverdische voetbalshirt",
+      "fr": "Maillot de football du Cap-Vert",
+      "hu": "Cape Verdian Soccer Jersey",
+      "pt": "Camisola de futebol cabo-verdiana"
+    },
+    "res_tricot_cw": {
+      "de": "Curacao Fußball Trikot",
+      "en": "Curacao Football Jersey",
+      "nl": "Curaçao Voetbal Jersey",
+      "fr": "Maillot de football de Curaçao",
+      "hu": "Curacao Soccer Jersey",
+      "pt": "Camisola de futebol de Curaçao"
+    },
+    "res_tricot_cz": {
+      "de": "Tschechisches Fußballtrikot",
+      "en": "Czechian Football Jersey",
+      "nl": "Tsjechische voetbaltrui",
+      "fr": "Maillot de football tchèque",
+      "hu": "Cseh futball mez",
+      "pt": "Camisola de futebol da República Checa"
+    },
+    "res_tricot_de": {
+      "de": "Deutsches Fußballtrikot",
+      "en": "German Football Jersey",
+      "nl": "Duitse voetbaltrui",
+      "fr": "Maillot de football allemand",
+      "hu": "Német futball mez",
+      "pt": "Camisola de futebol alemã"
+    },
+    "res_tricot_dz": {
+      "de": "Algerisches Fußballtrikot",
+      "en": "Algerian Football Jersey",
+      "nl": "Algerijnse voetbaltrui",
+      "fr": "Maillot de football algérien",
+      "hu": "Algériai futball mez",
+      "pt": "Camisola de futebol da Argélia"
+    },
+    "res_tricot_ec": {
+      "de": "Ecuadorianisches Fußballtrikot",
+      "en": "Ecuadorian Football Jersey",
+      "nl": "Ecuadoraanse voetbaltrui",
+      "fr": "Maillot de football de l'Équateur",
+      "hu": "Ecuadorian Soccer Jersey",
+      "pt": "Camisola de futebol equatoriana"
+    },
+    "res_tricot_eg": {
+      "de": "Ägyptisches Fußballtrikot",
+      "en": "Egyptian Football Jersey",
+      "nl": "Egyptische voetbaltrui",
+      "fr": "Maillot de football égyptien",
+      "hu": "Egyiptomi futball mez",
+      "pt": "Camisola de futebol egípcia"
+    },
+    "res_tricot_eng": {
+      "de": "England Fußball Trikot",
+      "en": "England Football Jersey",
+      "nl": "Engeland Voetbal Jersey",
+      "fr": "Maillot de football de l'Angleterre",
+      "hu": "Anglia futball mez",
+      "pt": "Camisola de futebol da Inglaterra"
+    },
+    "res_tricot_es": {
+      "de": "Spanisches Fußballtrikot",
+      "en": "Spanish Football Jersey",
+      "nl": "Spaanse voetbaltrui",
+      "fr": "Maillot de football espagnol",
+      "hu": "Spanyol futball mez",
+      "pt": "Camisola de futebol espanhola"
+    },
+    "res_tricot_fr": {
+      "de": "Französisches Fußballtrikot",
+      "en": "French Football Jersey",
+      "nl": "Franse voetbaltrui",
+      "fr": "Maillot de foot français",
+      "hu": "Francia futball mez",
+      "pt": "Camisola de futebol francesa"
+    },
+    "res_tricot_gh": {
+      "de": "Ghanaisches Fußballtrikot",
+      "en": "Ghanian Football Jersey",
+      "nl": "Ghanese voetbaltrui",
+      "fr": "Maillot de football ghanéen",
+      "hu": "Ghánai futball mez",
+      "pt": "Camisola de futebol do Gana"
+    },
+    "res_tricot_hr": {
+      "de": "Kroatisches Fußballtrikot",
+      "en": "Croatian Football Jersey",
+      "nl": "Kroatische voetbaltrui",
+      "fr": "Maillot de football croate",
+      "hu": "Horvát futball mez",
+      "pt": "Camisola de futebol croata"
+    },
+    "res_tricot_ht": {
+      "de": "Haitianisches Fußballtrikot",
+      "en": "Haitian Football Jersey",
+      "nl": "Haïtiaanse voetbaltrui",
+      "fr": "Maillot de football haïtien",
+      "hu": "Haiti futball mez",
+      "pt": "Camisola de futebol haitiana"
+    },
+    "res_tricot_iq": {
+      "de": "Irakisches Fußballtrikot",
+      "en": "Iraqian Football Jersey",
+      "nl": "Irak Voetbal Jersey",
+      "fr": "Maillot de football de l'Irak",
+      "hu": "Irak futball mez",
+      "pt": "Camisola de futebol do Iraque"
+    },
+    "res_tricot_ir": {
+      "de": "Iranisches Fußballtrikot",
+      "en": "Iranian Football Jersey",
+      "nl": "Iraanse voetbaltrui",
+      "fr": "Maillot de football iranien",
+      "hu": "Iráni futball mez",
+      "pt": "Camisola de futebol iraniana"
+    },
+    "res_tricot_jo": {
+      "de": "Jordanisches Fußballtrikot",
+      "en": "Jordanian Football Jersey",
+      "nl": "Jordaanse voetbaltrui",
+      "fr": "Maillot de football jordanien",
+      "hu": "Jordániai futball mez",
+      "pt": "Camisola de futebol da Jordânia"
+    },
+    "res_tricot_jp": {
+      "de": "Japanisches Fußballtrikot",
+      "en": "Japanese Football Jersey",
+      "nl": "Japanse voetbaltrui",
+      "fr": "Maillot de football japonais",
+      "hu": "Japán foci mez",
+      "pt": "Camisola de futebol japonesa"
+    },
+    "res_tricot_kr": {
+      "de": "Südkoreanisches Fußballtrikot",
+      "en": "South Korean Football Jersey",
+      "nl": "Zuid-Koreaanse voetbaltrui",
+      "fr": "Maillot de football sud-coréen",
+      "hu": "Dél-koreai futball mez",
+      "pt": "Camisola de futebol sul-coreana"
+    },
+    "res_tricot_ma": {
+      "de": "Marokkanisches Fußballtrikot",
+      "en": "Moroccan Football Jersey",
+      "nl": "Morrokaans Voetbal Jersey",
+      "fr": "Maillot de football de Morrocian",
+      "hu": "Morrocian Soccer Jersey",
+      "pt": "Camisola de Futebol de Morrocian"
+    },
+    "res_tricot_mx": {
+      "de": "Mexikanisches Fußballtrikot",
+      "en": "Mexican Football Jersey",
+      "nl": "Mexicaanse voetbaltrui",
+      "fr": "Maillot de football mexicain",
+      "hu": "Mexikói futball mez",
+      "pt": "Camisola de futebol mexicana"
+    },
+    "res_tricot_nl": {
+      "de": "Niederländisches Fußballtrikot",
+      "en": "Dutch Football Jersey",
+      "nl": "Nederlands Voetbal Trui",
+      "fr": "Maillot de football néerlandais",
+      "hu": "Holland futball mez",
+      "pt": "Camisola de futebol holandesa"
+    },
+    "res_tricot_no": {
+      "de": "Norwegisches Fußballtrikot",
+      "en": "Norwegian Football Jersey",
+      "nl": "Noorse voetbaltrui",
+      "fr": "Maillot de football norvégien",
+      "hu": "Norvég futball mez",
+      "pt": "Camisola de futebol norueguesa"
+    },
+    "res_tricot_nz": {
+      "de": "Neuseeland Fußballtrikot",
+      "en": "New Zealand Football Jersey",
+      "nl": "Nieuw-Zeeland Voetbal Jersey",
+      "fr": "Maillot de football de la Nouvelle-Zélande",
+      "hu": "Új-Zéland Soccer Jersey",
+      "pt": "Camisola de futebol da Nova Zelândia"
+    },
+    "res_tricot_pa": {
+      "de": "Panama Fußball Trikot",
+      "en": "Panama Football Jersey",
+      "nl": "Panama Voetbal Jersey",
+      "fr": "Maillot de football du Panama",
+      "hu": "Panama Soccer Jersey",
+      "pt": "Camisola de futebol do Panamá"
+    },
+    "res_tricot_pt": {
+      "de": "Portugiesisches Fußballtrikot",
+      "en": "Portuguese Football Jersey",
+      "nl": "Portugese voetbaltrui",
+      "fr": "Maillot de football portugais",
+      "hu": "Portugál futball mez",
+      "pt": "Camisola de futebol portuguesa"
+    },
+    "res_tricot_py": {
+      "de": "Paraguay Fußball Trikot",
+      "en": "Paraguay Football Jersey",
+      "nl": "Paraguay Voetbal Jersey",
+      "fr": "Maillot de foot du Paraguay",
+      "hu": "Paraguay Soccer Jersey",
+      "pt": "Camisola de futebol do Paraguai"
+    },
+    "res_tricot_qa": {
+      "de": "Katar Fußball Trikot",
+      "en": "Qatar Football Jersey",
+      "nl": "Qatar Voetbal Jersey",
+      "fr": "Maillot de football du Qatar",
+      "hu": "Katar Soccer Jersey",
+      "pt": "Camisola de futebol do Qatar"
+    },
+    "res_tricot_sa": {
+      "de": "Saudi-Arabisches Fußballtrikot",
+      "en": "Saudi Arabian Soccer Jersey",
+      "nl": "Saoedi-Arabische voetbaltrui",
+      "fr": "Maillot de football de l'Arabie Saoudite",
+      "hu": "Szaúd-arábiai futball mez",
+      "pt": "Camisola de futebol da Arábia Saudita"
+    },
+    "res_tricot_sct": {
+      "de": "Schottisches Fußballtrikot",
+      "en": "Scottish Football Jersey",
+      "nl": "Schotse voetbaltrui",
+      "fr": "Maillot de football écossais",
+      "hu": "Skót foci mez",
+      "pt": "Camisola de futebol escocesa"
+    },
+    "res_tricot_se": {
+      "de": "Schwedisches Fußballtrikot",
+      "en": "Swedish Football Jersey",
+      "nl": "Zweedse voetbaltrui",
+      "fr": "Maillot de football suédois",
+      "hu": "Svéd futball mez",
+      "pt": "Camisola de futebol sueca"
+    },
+    "res_tricot_sn": {
+      "de": "Senegalesisches Fußballtrikot",
+      "en": "Senegalian Football Jersey",
+      "nl": "Senegalese voetbaltrui",
+      "fr": "Maillot de football sénégalais",
+      "hu": "Szenegáli futball mez",
+      "pt": "Camisola de futebol do Senegal"
+    },
+    "res_tricot_tn": {
+      "de": "Tunesisches Fußballtrikot",
+      "en": "Tunisian Football Jersey",
+      "nl": "Tunesische voetbaltrui",
+      "fr": "Maillot de foot tunisien",
+      "hu": "Tunéziai futball mez",
+      "pt": "Camisola de futebol da Tunísia"
+    },
+    "res_tricot_tr": {
+      "de": "Türkisches Fußballtrikot",
+      "en": "Turkish Football Jersey",
+      "nl": "Turks Voetbal Jersey",
+      "fr": "Maillot de football turc",
+      "hu": "Török futball mez",
+      "pt": "Camisola de futebol turca"
+    },
+    "res_tricot_us": {
+      "de": "Amerikanisches Fußballtrikot",
+      "en": "American Football Jersey",
+      "nl": "Amerikaanse voetbaltrui",
+      "fr": "Maillot de football américain",
+      "hu": "Amerikai futball mez",
+      "pt": "Camisola de futebol americano"
+    },
+    "res_tricot_uy": {
+      "de": "Uruguayisches Fußballtrikot",
+      "en": "Uruguayian Football Jersey",
+      "nl": "Uruguay Voetbal Jersey",
+      "fr": "Maillot de football de l'Uruguay",
+      "hu": "Uruguay Soccer Jersey",
+      "pt": "Camisola de futebol do Uruguai"
+    },
+    "res_tricot_uz": {
+      "de": "Usbekisches Fußballtrikot",
+      "en": "Uzbekistanian Soccer Jersey",
+      "nl": "Oezbeekse voetbaltrui",
+      "fr": "Maillot de football de l'Ouzbékistan",
+      "hu": "Üzbegisztáni futball mez",
+      "pt": "Camisola de futebol do Uzbequistão"
+    },
+    "res_tricot_za": {
+      "de": "Südafrikanisches Fußballtrikot",
+      "en": "South African Soccer Jersey",
+      "nl": "Zuid-Afrikaanse voetbaltrui",
+      "fr": "Maillot de football sud-africain",
+      "hu": "Dél-afrikai futball mez",
+      "pt": "Camisola de futebol sul-africana"
+    },
     "res_tulip": {
       "de": "Tulpen",
       "en": "Tulips",
@@ -1602,6 +2786,14 @@
       "hu": "Tulipánok",
       "pt": "Tulipas"
     },
+    "res_vampire_juice": {
+      "de": "Kirsch-Vampirsaft",
+      "en": "Cherry-Vampire Juice",
+      "nl": "Cherry-Vampier Sap",
+      "fr": "Jus de cerise-vampire",
+      "hu": "Cseresznyevampír-lé",
+      "pt": "Suco de Cereja-Vampiro"
+    },
     "res_velvet": {
       "de": "Samt",
       "en": "Velvet",
@@ -1609,6 +2801,22 @@
       "fr": "Velours",
       "hu": "Bársony",
       "pt": "Veludo"
+    },
+    "res_visor_caps": {
+      "de": "[Deleted] Schildmützen",
+      "en": "[Deleted] Visor Caps",
+      "nl": "Zonneklep petten",
+      "fr": "Casquettes à visière",
+      "hu": "Sildes sapkák",
+      "pt": "Bonés com viseira"
+    },
+    "res_wafer_slices": {
+      "de": "Waferscheiben",
+      "en": "Wafer Slices",
+      "nl": "Waferschijven",
+      "fr": "Tranches de wafer",
+      "hu": "Wafer-szeletek",
+      "pt": "Fatias de wafer"
     },
     "res_waste_paper": {
       "de": "Altpapier",
@@ -1642,6 +2850,38 @@
       "hu": "Fehér papír",
       "pt": "Papel branco"
     },
+    "res_witch_broom": {
+      "de": "Hexenbesen",
+      "en": "Witch Broom",
+      "nl": "Heksenbezem",
+      "fr": "Balai de sorcière",
+      "hu": "Boszorkányseprű",
+      "pt": "Vassoura de bruxa"
+    },
+    "res_witch_costume": {
+      "de": "Hexenkostüm",
+      "en": "Witch Costume",
+      "nl": "Heksenkostuum",
+      "fr": "Costume de sorcière",
+      "hu": "Boszorkányjelmez",
+      "pt": "Fantasia de bruxa"
+    },
+    "res_wood_bowl": {
+      "de": "Holzschüssel",
+      "en": "Wooden Bowl",
+      "nl": "Houten kom",
+      "fr": "Bol en bois",
+      "hu": "Fatál",
+      "pt": "Wooden Bowl"
+    },
+    "res_wood_cabinet": {
+      "de": "Holzschränke",
+      "en": "Wooden cabinets",
+      "nl": "Houten kasten",
+      "fr": "Armoires en bois",
+      "hu": "Fából készült szekrények",
+      "pt": "Armários de madeira"
+    },
     "res_wood_chips": {
       "de": "Holzspäne",
       "en": "Wood chips",
@@ -1649,6 +2889,86 @@
       "fr": "Copeaux de bois",
       "hu": "Faforgács",
       "pt": "Cavacos de madeira"
+    },
+    "res_wood_fence": {
+      "de": "Holzzäune",
+      "en": "Wood fences",
+      "nl": "Houten hekken",
+      "fr": "Clôtures en bois",
+      "hu": "Fa kerítések",
+      "pt": "Cercas de madeira"
+    },
+    "res_wood_log": {
+      "de": "Baumstämme",
+      "en": "Wood logs",
+      "nl": "Boomstammen",
+      "fr": "Bûches de bois",
+      "hu": "Farönkök",
+      "pt": "Toros de madeira"
+    },
+    "res_wood_wool": {
+      "de": "Holzwolle",
+      "en": "Wood wool",
+      "nl": "Houtwol",
+      "fr": "Laine de bois",
+      "hu": "Fagyapot",
+      "pt": "Lã de madeira"
+    },
+    "res_wooden_balance_bike": {
+      "de": "Holzlaufräder",
+      "en": "Wooden balance bikes",
+      "nl": "Houten loopfietsen",
+      "fr": "Draisiennes en bois",
+      "hu": "Fa futóbiciklik",
+      "pt": "Bicicletas de equilíbrio de madeira"
+    },
+    "res_wooden_bike": {
+      "de": "Holzfahrrad",
+      "en": "Wooden Bike",
+      "nl": "Houten fiets",
+      "fr": "Vélo en bois",
+      "hu": "Fa kerékpár",
+      "pt": "Wooden Bike"
+    },
+    "res_wooden_crate": {
+      "de": "Holzkisten",
+      "en": "Wooden crates",
+      "nl": "Houten kratten",
+      "fr": "Caisses en bois",
+      "hu": "Fából készült ládák",
+      "pt": "Caixotes de madeira"
+    },
+    "res_wooden_plank": {
+      "de": "Holzbretter",
+      "en": "Wooden planks",
+      "nl": "Houten planken",
+      "fr": "Planches en bois",
+      "hu": "Fadeszkák",
+      "pt": "Tábuas de madeira"
+    },
+    "res_wooden_slat": {
+      "de": "Holzlatten",
+      "en": "Wooden slats",
+      "nl": "Houten latten",
+      "fr": "Lattes en bois",
+      "hu": "Falécek",
+      "pt": "Ripinhas de madeira"
+    },
+    "res_wooden_table": {
+      "de": "Holztische",
+      "en": "Wooden tables",
+      "nl": "Houten tafels",
+      "fr": "Tables en bois",
+      "hu": "Fából készült asztalok",
+      "pt": "Mesas de madeira"
+    },
+    "res_wooden_toy_car": {
+      "de": "Holzspielzeugautos",
+      "en": "Wooden toy cars",
+      "nl": "Houten speelgoedauto's",
+      "fr": "Voitures en bois",
+      "hu": "Fa játékautók",
+      "pt": "Carrinhos de brinquedo de madeira"
     },
     "res_wool": {
       "de": "Wolle",
@@ -1689,6 +3009,1258 @@
       "fr": "Fil de laine",
       "hu": "Gyapjú fonal",
       "pt": "Fios de lã"
+    },
+    "res_zombie_costume": {
+      "de": "Zombiekostüm",
+      "en": "Zombie Costume",
+      "nl": "Zombiekostuum",
+      "fr": "Costume de zombie",
+      "hu": "Zombijelmez",
+      "pt": "Fantasia de zumbi"
+    }
+  },
+  "orders": {
+    "lao_bulk_all": {
+      "de": "Gemischter Palettenauftrag",
+      "en": "Mixed Bulk Goods Order",
+      "nl": "Gemengde bulkgoederen",
+      "fr": "Commande de marchandises en gros variées",
+      "hu": "Vegyes nagy tételű árurendelés",
+      "pt": "Pedido misto de produtos em grande quantidade"
+    },
+    "lao_bulk_all_t2": {
+      "de": "Gemischter Palettenauftrag – Stufe 2",
+      "en": "Mixed Bulk Goods Order – Tier 2",
+      "nl": "Gemengde bulkgoederen – Niveau 2",
+      "fr": "Commande de marchandises en gros variées – Niveau 2",
+      "hu": "Vegyes nagy tételű árurendelés – Szint 2",
+      "pt": "Pedido misto de produtos em grande quantidade – Nível 2"
+    },
+    "lao_bulk_all_t3": {
+      "de": "Gemischter Palettenauftrag – Stufe 3",
+      "en": "Mixed Bulk Goods Order – Tier 3",
+      "nl": "Gemengde bulkgoederen – Niveau 3",
+      "fr": "Commande de marchandises en gros variées – Niveau 3",
+      "hu": "Vegyes nagy tételű árurendelés – Szint 3",
+      "pt": "Pedido misto de produtos em grande quantidade – Nível 3"
+    },
+    "lao_event_easter": {
+      "de": "XXL-Oster-Event-Auftrag",
+      "en": "XXL Easter Event Order",
+      "nl": "XXL paasevenement bestellen",
+      "fr": "Commande XXL pour l'événement de Pâques",
+      "hu": "XXL húsvéti esemény megrendelése",
+      "pt": "Encomenda para evento de Páscoa XXL"
+    },
+    "lao_event_valentine_large": {
+      "de": "Großer Valentinstag-Auftrag",
+      "en": "Large Valentines Day Order",
+      "nl": "Grote Valentijnsdag Bestelling",
+      "fr": "Commande importante pour la Saint-Valentin",
+      "hu": "Nagy Valentin-napi megrendelés",
+      "pt": "Encomenda grande para o Dia dos Namorados"
+    },
+    "lao_event_valentine_small": {
+      "de": "Kleiner Valentinstag-Auftrag",
+      "en": "Small Valentines Day Order",
+      "nl": "Kleine Valentijnsdag Bestelling",
+      "fr": "Petite commande pour la Saint-Valentin",
+      "hu": "Kis Valentin-napi megrendelés",
+      "pt": "Encomenda pequena para o Dia dos Namorados"
+    },
+    "lao_food_bakery": {
+      "de": "XXL-Bäckerei-Lieferung",
+      "en": "XXL Bakery Delivery",
+      "nl": "XXL Bakkerij Levering",
+      "fr": "Livraison de la boulangerie XXL",
+      "hu": "XXL pékség kiszállítás",
+      "pt": "Entrega de padaria XXL"
+    },
+    "lao_food_basic": {
+      "de": "Alltagslebensmittel",
+      "en": "Everyday Food Order",
+      "nl": "Dagelijkse levensmiddelen",
+      "fr": "Produits alimentaires du quotidien",
+      "hu": "Mindennapi élelmiszerek",
+      "pt": "Alimentos do dia a dia"
+    },
+    "lao_food_basic_t2": {
+      "de": "Alltagslebensmittel – Stufe 2",
+      "en": "Everyday Food Order – Tier 2",
+      "nl": "Dagelijkse levensmiddelen – Niveau 2",
+      "fr": "Produits alimentaires du quotidien – Niveau 2",
+      "hu": "Mindennapi élelmiszerek – Szint 2",
+      "pt": "Alimentos do dia a dia – Nível 2"
+    },
+    "lao_food_basic_t3": {
+      "de": "Alltagslebensmittel – Stufe 3",
+      "en": "Everyday Food Order – Tier 3",
+      "nl": "Dagelijkse levensmiddelen – Niveau 3",
+      "fr": "Produits alimentaires du quotidien – Niveau 3",
+      "hu": "Mindennapi élelmiszerek – Szint 3",
+      "pt": "Alimentos do dia a dia – Nível 3"
+    },
+    "lao_food_basic_t4": {
+      "de": "Alltagslebensmittel – Stufe 4",
+      "en": "Everyday Food Order – Tier 4",
+      "nl": "Dagelijkse levensmiddelen – Niveau 4",
+      "fr": "Produits alimentaires du quotidien – Niveau 4",
+      "hu": "Mindennapi élelmiszerek – Szint 4",
+      "pt": "Alimentos do dia a dia – Nível 4"
+    },
+    "lao_food_basic_t5": {
+      "de": "Alltagslebensmittel – Stufe 5",
+      "en": "Everyday Food Order – Tier 5",
+      "nl": "Dagelijkse levensmiddelen – Niveau 5",
+      "fr": "Produits alimentaires du quotidien – Niveau 5",
+      "hu": "Mindennapi élelmiszerek – Szint 5",
+      "pt": "Alimentos do dia a dia – Nível 5"
+    },
+    "lao_food_everything_flour": {
+      "de": "Alles rund um Mehl",
+      "en": "Everything Flour",
+      "nl": "Alles van meel",
+      "fr": "Tout sur la farine",
+      "hu": "Minden, ami liszt",
+      "pt": "Tudo de farinha"
+    },
+    "lao_food_everything_flour_t2": {
+      "de": "Alles rund um Mehl – Stufe 2",
+      "en": "Everything Flour – Tier 2",
+      "nl": "Alles van meel – Niveau 2",
+      "fr": "Tout sur la farine – Niveau 2",
+      "hu": "Minden, ami liszt – Szint 2",
+      "pt": "Tudo de farinha – Nível 2"
+    },
+    "lao_food_everything_flour_t3": {
+      "de": "Alles rund um Mehl – Stufe 3",
+      "en": "Everything Flour – Tier 3",
+      "nl": "Alles van meel – Niveau 3",
+      "fr": "Tout sur la farine – Niveau 3",
+      "hu": "Minden, ami liszt – Szint 3",
+      "pt": "Tudo de farinha – Nível 3"
+    },
+    "lao_food_everything_fruits": {
+      "de": "Alles rund um Obst",
+      "en": "Everything Fruit",
+      "nl": "Alles van fruit",
+      "fr": "Tout sur les fruits",
+      "hu": "Minden, ami gyümölcs",
+      "pt": "Tudo de frutas"
+    },
+    "lao_food_everything_fruits_t2": {
+      "de": "Alles rund um Obst – Stufe 2",
+      "en": "Everything Fruit – Tier 2",
+      "nl": "Alles van fruit – Niveau 2",
+      "fr": "Tout sur les fruits – Niveau 2",
+      "hu": "Minden, ami gyümölcs – Szint 2",
+      "pt": "Tudo de frutas – Nível 2"
+    },
+    "lao_food_everything_fruits_t3": {
+      "de": "Alles rund um Obst – Stufe 3",
+      "en": "Everything Fruit – Tier 3",
+      "nl": "Alles van fruit – Niveau 3",
+      "fr": "Tout sur les fruits – Niveau 3",
+      "hu": "Minden, ami gyümölcs – Szint 3",
+      "pt": "Tudo de frutas – Nível 3"
+    },
+    "lao_food_everything_potato": {
+      "de": "Alles rund um Kartoffeln",
+      "en": "Everything Potato",
+      "nl": "Alles van aardappelen",
+      "fr": "Tout sur la pomme de terre",
+      "hu": "Minden, ami burgonya",
+      "pt": "Tudo de batata"
+    },
+    "lao_food_everything_potato_t2": {
+      "de": "Alles rund um Kartoffeln – Stufe 2",
+      "en": "Everything Potato – Tier 2",
+      "nl": "Alles van aardappelen – Niveau 2",
+      "fr": "Tout sur la pomme de terre – Niveau 2",
+      "hu": "Minden, ami burgonya – Szint 2",
+      "pt": "Tudo de batata – Nível 2"
+    },
+    "lao_food_everything_potato_t3": {
+      "de": "Alles rund um Kartoffeln – Stufe 3",
+      "en": "Everything Potato – Tier 3",
+      "nl": "Alles van aardappelen – Niveau 3",
+      "fr": "Tout sur la pomme de terre – Niveau 3",
+      "hu": "Minden, ami burgonya – Szint 3",
+      "pt": "Tudo de batata – Nível 3"
+    },
+    "lao_food_fantastic_fries": {
+      "de": "Fantastischer Fritten Auftrag",
+      "en": "Fantastic Fries Order",
+      "nl": "Bestelling van fantastische frietjes",
+      "fr": "Commande de frites fantastiques",
+      "hu": "Fantasztikus sültkrumpli-rendelés",
+      "pt": "Pedido de batatas fritas fantásticas"
+    },
+    "lao_food_fast_food": {
+      "de": "Fast-Food-Favoriten",
+      "en": "Fast Food Favorites",
+      "nl": "Fastfoodfavorieten",
+      "fr": "Favoris de la restauration rapide",
+      "hu": "Gyorséttermi kedvencek",
+      "pt": "Favoritos do fast-food"
+    },
+    "lao_food_fast_food_t2": {
+      "de": "Fast-Food-Favoriten – Stufe 2",
+      "en": "Fast Food Favorites – Tier 2",
+      "nl": "Fastfoodfavorieten – Niveau 2",
+      "fr": "Favoris de la restauration rapide – Niveau 2",
+      "hu": "Gyorséttermi kedvencek – Szint 2",
+      "pt": "Favoritos do fast-food – Nível 2"
+    },
+    "lao_food_fast_food_t3": {
+      "de": "Fast-Food-Favoriten – Stufe 3",
+      "en": "Fast Food Favorites – Tier 3",
+      "nl": "Fastfoodfavorieten – Niveau 3",
+      "fr": "Favoris de la restauration rapide – Niveau 3",
+      "hu": "Gyorséttermi kedvencek – Szint 3",
+      "pt": "Favoritos do fast-food – Nível 3"
+    },
+    "lao_food_flower": {
+      "de": "Große Blumenbestellung",
+      "en": "Large Flower Order",
+      "nl": "Grote bloemenbestelling",
+      "fr": "Grande commande de fleurs",
+      "hu": "Nagy virág rendelés",
+      "pt": "Encomenda de flores grandes"
+    },
+    "lao_food_fruits": {
+      "de": "Fruchtfieber",
+      "en": "Fruit Frenzy",
+      "nl": "Fruit Frenzy",
+      "fr": "La frénésie des fruits",
+      "hu": "Gyümölcs őrület",
+      "pt": "Frenesi da fruta"
+    },
+    "lao_food_going_green": {
+      "de": "Alles im Grünen",
+      "en": "All green",
+      "nl": "Alles groen",
+      "fr": "Tout en vert",
+      "hu": "Minden zöld",
+      "pt": "Tudo verde"
+    },
+    "lao_food_going_green_t2": {
+      "de": "Alles im Grünen – Stufe 2",
+      "en": "All green – Tier 2",
+      "nl": "Alles groen – Niveau 2",
+      "fr": "Tout en vert – Niveau 2",
+      "hu": "Minden zöld – Szint 2",
+      "pt": "Tudo verde – Nível 2"
+    },
+    "lao_food_going_green_t3": {
+      "de": "Alles im Grünen – Stufe 3",
+      "en": "All green – Tier 3",
+      "nl": "Alles groen – Niveau 3",
+      "fr": "Tout en vert – Niveau 3",
+      "hu": "Minden zöld – Szint 3",
+      "pt": "Tudo verde – Nível 3"
+    },
+    "lao_food_l": {
+      "de": "Großer Lebensmittelvertrag",
+      "en": "Large Food Contract",
+      "nl": "Groot voedselcontract",
+      "fr": "Grand contrat alimentaire",
+      "hu": "Nagy élelmiszer szerződés",
+      "pt": "Grande contrato alimentar"
+    },
+    "lao_food_m": {
+      "de": "Mittlerer Lebensmittel-Auftrag",
+      "en": "Medium Food Order",
+      "nl": "Medium Voedselbestelling",
+      "fr": "Commande de nourriture moyenne",
+      "hu": "Közepes élelmiszer megrendelés",
+      "pt": "Encomenda de comida média"
+    },
+    "lao_food_meat": {
+      "de": "Großer Fleischauftrag",
+      "en": "Large meat order",
+      "nl": "Grote vleesbestelling",
+      "fr": "Grande commande de viande",
+      "hu": "Nagy húsrendelés",
+      "pt": "Grande pedido de carnes"
+    },
+    "lao_food_meat_t2": {
+      "de": "Großer Fleischauftrag – Stufe 2",
+      "en": "Large meat order – Tier 2",
+      "nl": "Grote vleesbestelling – Niveau 2",
+      "fr": "Grande commande de viande – Niveau 2",
+      "hu": "Nagy húsrendelés – Szint 2",
+      "pt": "Grande pedido de carnes – Nível 2"
+    },
+    "lao_food_meat_t3": {
+      "de": "Großer Fleischauftrag – Stufe 3",
+      "en": "Large meat order – Tier 3",
+      "nl": "Grote vleesbestelling – Niveau 3",
+      "fr": "Grande commande de viande – Niveau 3",
+      "hu": "Nagy húsrendelés – Szint 3",
+      "pt": "Grande pedido de carnes – Nível 3"
+    },
+    "lao_food_mixed_bulks": {
+      "de": "XXL-Paletten-Lebensmittelbestellung",
+      "en": "XXL Pallets Foods Order",
+      "nl": "XXL Pallets Levensmiddelenbestelling",
+      "fr": "Palettes XXL Commande de produits alimentaires",
+      "hu": "XXL raklapok Élelmiszerek rendelése",
+      "pt": "Encomenda de paletes XXL para alimentos"
+    },
+    "lao_food_mixed_bulks_small": {
+      "de": "XL-Paletten-Lebensmittelbestellung",
+      "en": "XL Pallets Foods Order",
+      "nl": "XL-bestelling van voedingsmiddelen op pallets",
+      "fr": "Commande XL de produits alimentaires sur palettes",
+      "hu": "XL raklapos élelmiszer-rendelés",
+      "pt": "Pedido XL de produtos alimentícios em paletes"
+    },
+    "lao_food_mixed_bulks_t2": {
+      "de": "XXL-Lebensmittelpalettenauftrag – Stufe 2",
+      "en": "XXL Pallets Foods Order – Tier 2",
+      "nl": "XXL-bestelling voedselpallets – Niveau 2",
+      "fr": "Commande XXL de palettes alimentaires – Niveau 2",
+      "hu": "XXL élelmiszerraklap-rendelés – Szint 2",
+      "pt": "Pedido XXL de paletes de alimentos – Nível 2"
+    },
+    "lao_food_mixed_bulks_t3": {
+      "de": "XXL-Lebensmittelpalettenauftrag – Stufe 3",
+      "en": "XXL Pallets Foods Order – Tier 3",
+      "nl": "XXL-bestelling voedselpallets – Niveau 3",
+      "fr": "Commande XXL de palettes alimentaires – Niveau 3",
+      "hu": "XXL élelmiszerraklap-rendelés – Szint 3",
+      "pt": "Pedido XXL de paletes de alimentos – Nível 3"
+    },
+    "lao_food_mixed_bulks_t4": {
+      "de": "XXL-Lebensmittelpalettenauftrag – Stufe 4",
+      "en": "XXL Pallets Foods Order – Tier 4",
+      "nl": "XXL-bestelling voedselpallets – Niveau 4",
+      "fr": "Commande XXL de palettes alimentaires – Niveau 4",
+      "hu": "XXL élelmiszerraklap-rendelés – Szint 4",
+      "pt": "Pedido XXL de paletes de alimentos – Nível 4"
+    },
+    "lao_food_mixed_bulks_t5": {
+      "de": "XXL-Lebensmittelpalettenauftrag – Stufe 5",
+      "en": "XXL Pallets Foods Order – Tier 5",
+      "nl": "XXL-bestelling voedselpallets – Niveau 5",
+      "fr": "Commande XXL de palettes alimentaires – Niveau 5",
+      "hu": "XXL élelmiszerraklap-rendelés – Szint 5",
+      "pt": "Pedido XXL de paletes de alimentos – Nível 5"
+    },
+    "lao_food_s": {
+      "de": "Kleiner Lebensmittel-Auftrag",
+      "en": "Small Food Order",
+      "nl": "Kleine voedselbestelling",
+      "fr": "Petite commande de nourriture",
+      "hu": "Kis élelmiszer megrendelés",
+      "pt": "Encomenda de alimentos pequenos"
+    },
+    "lao_food_xl": {
+      "de": "XL-Auftrag für Snacks & Pizza",
+      "en": "XL Snacks & Pizza Order",
+      "nl": "XL Snacks & Pizza bestellen",
+      "fr": "Commande de snacks et de pizzas XL",
+      "hu": "XL Snack & Pizza megrendelés",
+      "pt": "Encomenda de Snacks e Pizza XL"
+    },
+    "lao_food_xl_bulk": {
+      "de": "XL-Lebensmittelauftrag",
+      "en": "XL Food Order",
+      "nl": "XL Voedselbestelling",
+      "fr": "Commande de nourriture XL",
+      "hu": "XL élelmiszer megrendelés",
+      "pt": "Encomenda de alimentos XL"
+    },
+    "lao_food_xxl": {
+      "de": "XXL-Auftrag für Snacks & Pizza",
+      "en": "XXL Snacks & Pizza Order",
+      "nl": "XXL Snacks & Pizza bestellen",
+      "fr": "Commande de snacks et de pizzas XXL",
+      "hu": "XXL Snack & Pizza megrendelés",
+      "pt": "Encomenda de Snacks e Pizza XXL"
+    },
+    "lao_food_xxl_bulk_pizza": {
+      "de": "XXXL-Pizza-Auftrag",
+      "en": "XXXL Pizza Order",
+      "nl": "XXXL Pizza bestellen",
+      "fr": "Commande de pizzas XXXL",
+      "hu": "XXXL Pizza megrendelés",
+      "pt": "Encomenda de pizza XXXL"
+    },
+    "lao_food_xxl_bulk_snack": {
+      "de": "XXXL-Snack-Auftrag",
+      "en": "XXXL Snack Order",
+      "nl": "XXXL snack bestellen",
+      "fr": "Commande de snacks XXXL",
+      "hu": "XXXL Snack megrendelés",
+      "pt": "Encomenda de snacks XXXL"
+    },
+    "lao_football_1": {
+      "de": "Champion-Fußballtrikot-Auftrag",
+      "en": "Champion Soccer Jersey Order",
+      "nl": "Kampioen Voetbaltrui Bestellen",
+      "fr": "Commande de maillots de football Champion",
+      "hu": "Champion Soccer Jersey rendelés",
+      "pt": "Encomenda de camisolas de futebol de campeão"
+    },
+    "lao_football_16_1": {
+      "de": "Mittlerer Fußballtrikot-Auftrag 1",
+      "en": "Medium Soccer-Jersey Order 1",
+      "nl": "Medium Voetbaltrui Bestellen 1",
+      "fr": "Medium Soccer-Jersey Order 1",
+      "hu": "Közepes foci-mez rendelés 1",
+      "pt": "Encomenda de camisolas de futebol médias 1"
+    },
+    "lao_football_16_2": {
+      "de": "Mittlerer Fußballtrikot-Auftrag 2",
+      "en": "Medium Soccer-Jersey Order 2",
+      "nl": "Medium Voetbaltrui Bestellen 2",
+      "fr": "Medium Soccer-Jersey Order 2",
+      "hu": "Közepes foci-mez rendelés 2",
+      "pt": "Encomenda de camisolas de futebol médias 2"
+    },
+    "lao_football_16_3": {
+      "de": "Mittlerer Fußballtrikot-Auftrag 4",
+      "en": "Medium Soccer-Jersey Order 3",
+      "nl": "Medium Voetbaltrui Bestellen 3",
+      "fr": "Medium Soccer-Jersey Order 3",
+      "hu": "Közepes foci-mez rendelés 3",
+      "pt": "Encomenda de camisolas de futebol médias 3"
+    },
+    "lao_football_16_4": {
+      "de": "Medium Fußball-Trikot Auftrag 4",
+      "en": "Medium Soccer-Jersey Order 4",
+      "nl": "Medium Voetbaltrui Bestellen 4",
+      "fr": "Medium Soccer-Jersey Order 4",
+      "hu": "Közepes foci-mez rendelés 4",
+      "pt": "Encomenda de camisolas de futebol médias 4"
+    },
+    "lao_football_2": {
+      "de": "XXL-Fußballtrikot-Auftrag",
+      "en": "XXL Football Jersey Order",
+      "nl": "XXL Voetbal Trui Bestellen",
+      "fr": "Commande de maillots de football XXL",
+      "hu": "XXL futball mez rendelés",
+      "pt": "Encomenda de camisolas de futebol XXL"
+    },
+    "lao_football_32_1": {
+      "de": "Kleiner Fußballtrikot-Auftrag 1",
+      "en": "Small Soccer-Jersey Order 1",
+      "nl": "Kleine voetbaltrui bestellen 1",
+      "fr": "Petite commande de maillots de football 1",
+      "hu": "Kis foci-mez rendelés 1",
+      "pt": "Encomenda de camisolas de futebol pequenas 1"
+    },
+    "lao_football_32_2": {
+      "de": "Kleiner Fußballtrikot-Auftrag 2",
+      "en": "Small Soccer-Jersey Order 2",
+      "nl": "Kleine voetbaltrui bestellen 2",
+      "fr": "Petite commande de maillots de football 2",
+      "hu": "Kis foci-mez rendelés 2",
+      "pt": "Encomenda de camisolas de futebol pequenas 2"
+    },
+    "lao_football_4_1": {
+      "de": "XL-Fußballtrikot-Auftrag",
+      "en": "XL Football Jersey Order",
+      "nl": "XL Voetbaltrui Bestellen",
+      "fr": "Commande de maillots de football XL",
+      "hu": "XL Soccer Jersey rendelés",
+      "pt": "Encomenda de camisolas de futebol XL"
+    },
+    "lao_football_8_1": {
+      "de": "Großer Fußballtrikot Auftrag 1",
+      "en": "Large Soccer Jersey Order 1",
+      "nl": "Voetbalshirt groot Bestel 1",
+      "fr": "Grand maillot de football Commander 1",
+      "hu": "Nagy focimez rendelés 1",
+      "pt": "Camisola de futebol grande Encomenda 1"
+    },
+    "lao_football_8_2": {
+      "de": "Großer Fußballtrikot-Auftrag 2",
+      "en": "Large Soccer Jersey Order 2",
+      "nl": "Voetbalshirt groot Bestel 2",
+      "fr": "Grand maillot de football Commander 2",
+      "hu": "Nagy focimez rendelés 2",
+      "pt": "Camisola de futebol grande Encomenda 2"
+    },
+    "lao_general_1": {
+      "de": "Kleiner Allianz-Auftrag",
+      "en": "Small Alliance Order",
+      "nl": "Kleine alliantie-bestelling",
+      "fr": "Petite alliance - Commande",
+      "hu": "Kis szövetségi megrendelés",
+      "pt": "Pequena Aliança - Encomendar"
+    },
+    "lao_general_2": {
+      "de": "XXL-Textil-Allianzauftrag",
+      "en": "Medium Alliance Order",
+      "nl": "Medium alliantie-order",
+      "fr": "Alliance moyenne - Commande",
+      "hu": "Közepes szövetségi megrendelés",
+      "pt": "Medium Alliance-Order"
+    },
+    "lao_general_3": {
+      "de": "Großer Allianz-Auftrag",
+      "en": "Large Alliance Order",
+      "nl": "Grote alliantie-order",
+      "fr": "Grande alliance - Commande",
+      "hu": "Nagy szövetségi megrendelés",
+      "pt": "Grande aliança - Encomendar"
+    },
+    "lao_mixed_chains": {
+      "de": "Gemischte Produktionsketten",
+      "en": "Mixed Production Chains",
+      "nl": "Gemengde productieketens",
+      "fr": "Chaînes de production mixtes",
+      "hu": "Vegyes termelési láncok",
+      "pt": "Cadeias de produção mistas"
+    },
+    "lao_mixed_chains_t2": {
+      "de": "Gemischte Produktionsketten – Stufe 2",
+      "en": "Mixed Production Chains – Tier 2",
+      "nl": "Gemengde productieketens – Niveau 2",
+      "fr": "Chaînes de production mixtes – Niveau 2",
+      "hu": "Vegyes termelési láncok – Szint 2",
+      "pt": "Cadeias de produção mistas – Nível 2"
+    },
+    "lao_mixed_chains_t3": {
+      "de": "Gemischte Produktionsketten – Stufe 3",
+      "en": "Mixed Production Chains – Tier 3",
+      "nl": "Gemengde productieketens – Niveau 3",
+      "fr": "Chaînes de production mixtes – Niveau 3",
+      "hu": "Vegyes termelési láncok – Szint 3",
+      "pt": "Cadeias de produção mistas – Nível 3"
+    },
+    "lao_textile_bulk": {
+      "de": "XXL Textil Allianzauftrag",
+      "en": "XXL Textile Alliance Order",
+      "nl": "XXL Textiel Alliance Bestelling",
+      "fr": "Commande de l'Alliance textile XXL",
+      "hu": "XXL Textilszövetség megrendelése",
+      "pt": "Encomenda da XXL Textile Alliance"
+    },
+    "lao_textile_clothes": {
+      "de": "Kleidungs-Allianzauftrag",
+      "en": "Clothes Alliance Order",
+      "nl": "Kleding Alliance bestellen",
+      "fr": "Commande de l'Alliance vestimentaire",
+      "hu": "Ruhák Szövetség Rendelés",
+      "pt": "Encomenda da Clothes Alliance"
+    },
+    "lao_textile_m": {
+      "de": "Allianzauftrag für Garn & Stoffe",
+      "en": "Yarn & Fabrics Alliance Order",
+      "nl": "Garen & Stoffen Alliance bestellen",
+      "fr": "Commande de l'Alliance des fils et tissus",
+      "hu": "Fonal és szövetség szövetség megrendelése",
+      "pt": "Encomenda da Yarn & Fabrics Alliance"
+    },
+    "lao_textile_recycle_basic": {
+      "de": "Textilien & Recycling – Grundlagen",
+      "en": "Textiles & Recycling Basics",
+      "nl": "Textiel en recycling: de basis",
+      "fr": "Textiles et recyclage : les bases",
+      "hu": "Textil és újrahasznosítás alapjai",
+      "pt": "Têxteis e reciclagem: o básico"
+    },
+    "lao_textile_recycle_basic_t2": {
+      "de": "Textilien & Recycling – Grundlagen – Stufe 2",
+      "en": "Textiles & Recycling Basics – Tier 2",
+      "nl": "Textiel en recycling: de basis – Niveau 2",
+      "fr": "Textiles et recyclage : les bases – Niveau 2",
+      "hu": "Textil és újrahasznosítás alapjai – Szint 2",
+      "pt": "Têxteis e reciclagem: o básico – Nível 2"
+    },
+    "lao_textile_recycle_basic_t3": {
+      "de": "Textilien & Recycling – Grundlagen – Stufe 3",
+      "en": "Textiles & Recycling Basics – Tier 3",
+      "nl": "Textiel en recycling: de basis – Niveau 3",
+      "fr": "Textiles et recyclage : les bases – Niveau 3",
+      "hu": "Textil és újrahasznosítás alapjai – Szint 3",
+      "pt": "Têxteis e reciclagem: o básico – Nível 3"
+    },
+    "lao_textile_recycle_processed": {
+      "de": "Verarbeitete Textilien & Recyclingmaterialien",
+      "en": "Processed Textiles & Recycled Materials",
+      "nl": "Bewerkt textiel en gerecyclede materialen",
+      "fr": "Textiles transformés et matériaux recyclés",
+      "hu": "Feldolgozott textíliák és újrahasznosított anyagok",
+      "pt": "Têxteis processados e materiais reciclados"
+    },
+    "lao_textile_recycle_processed_t2": {
+      "de": "Verarbeitete Textilien & Recyclingmaterialien – Stufe 2",
+      "en": "Processed Textiles & Recycled Materials – Tier 2",
+      "nl": "Bewerkt textiel en gerecyclede materialen – Niveau 2",
+      "fr": "Textiles transformés et matériaux recyclés – Niveau 2",
+      "hu": "Feldolgozott textíliák és újrahasznosított anyagok – Szint 2",
+      "pt": "Têxteis processados e materiais reciclados – Nível 2"
+    },
+    "lao_textile_recycle_processed_t3": {
+      "de": "Verarbeitete Textilien & Recyclingmaterialien – Stufe 3",
+      "en": "Processed Textiles & Recycled Materials – Tier 3",
+      "nl": "Bewerkt textiel en gerecyclede materialen – Niveau 3",
+      "fr": "Textiles transformés et matériaux recyclés – Niveau 3",
+      "hu": "Feldolgozott textíliák és újrahasznosított anyagok – Szint 3",
+      "pt": "Têxteis processados e materiais reciclados – Nível 3"
+    },
+    "lao_textile_recycle_products": {
+      "de": "Textilien & Recyclingprodukte",
+      "en": "Textiles & Recycled Products",
+      "nl": "Textiel en gerecyclede producten",
+      "fr": "Textiles et produits recyclés",
+      "hu": "Textíliák és újrahasznosított termékek",
+      "pt": "Têxteis e produtos reciclados"
+    },
+    "lao_textile_recycle_products_t2": {
+      "de": "Textilien & Recyclingprodukte – Stufe 2",
+      "en": "Textiles & Recycled Products – Tier 2",
+      "nl": "Textiel en gerecyclede producten – Niveau 2",
+      "fr": "Textiles et produits recyclés – Niveau 2",
+      "hu": "Textíliák és újrahasznosított termékek – Szint 2",
+      "pt": "Têxteis e produtos reciclados – Nível 2"
+    },
+    "lao_textile_recycle_products_t3": {
+      "de": "Textilien & Recyclingprodukte – Stufe 3",
+      "en": "Textiles & Recycled Products – Tier 3",
+      "nl": "Textiel en gerecyclede producten – Niveau 3",
+      "fr": "Textiles et produits recyclés – Niveau 3",
+      "hu": "Textíliák és újrahasznosított termékek – Szint 3",
+      "pt": "Têxteis e produtos reciclados – Nível 3"
+    },
+    "lao_textile_s": {
+      "de": "Kleiner Textil-Allianzauftrag",
+      "en": "Small Textile alliance order",
+      "nl": "Kleine textielalliantie bestelling",
+      "fr": "Commande d'une petite alliance textile",
+      "hu": "Kis textilszövetségi megrendelés",
+      "pt": "Encomenda de uma pequena aliança têxtil"
+    },
+    "lao_textile_textiles": {
+      "de": "Großer Textil-Allianzauftrag",
+      "en": "Large Textile Alliance Order",
+      "nl": "Grote textielalliantiebestelling",
+      "fr": "Grande commande de l'Alliance textile",
+      "hu": "A Textile Alliance nagyszabású megrendelése",
+      "pt": "Grande encomenda da Aliança Têxtil"
+    },
+    "lao_wood_basic": {
+      "de": "Grundlagen der Holzindustrie",
+      "en": "Wood Industry Basics",
+      "nl": "Basis van de houtindustrie",
+      "fr": "Les bases de l'industrie du bois",
+      "hu": "A faipar alapjai",
+      "pt": "Noções básicas da indústria madeireira"
+    },
+    "lao_wood_basic_t2": {
+      "de": "Grundlagen der Holzindustrie – Stufe 2",
+      "en": "Wood Industry Basics – Tier 2",
+      "nl": "Basis van de houtindustrie – Niveau 2",
+      "fr": "Les bases de l'industrie du bois – Niveau 2",
+      "hu": "A faipar alapjai – Szint 2",
+      "pt": "Noções básicas da indústria madeireira – Nível 2"
+    },
+    "lao_wood_basic_t3": {
+      "de": "Grundlagen der Holzindustrie – Stufe 3",
+      "en": "Wood Industry Basics – Tier 3",
+      "nl": "Basis van de houtindustrie – Niveau 3",
+      "fr": "Les bases de l'industrie du bois – Niveau 3",
+      "hu": "A faipar alapjai – Szint 3",
+      "pt": "Noções básicas da indústria madeireira – Nível 3"
+    },
+    "lao_wood_bulk": {
+      "de": "XXL-Möbelbestellung",
+      "en": "XXL Furniture Order",
+      "nl": "XXL-meubelbestelling",
+      "fr": "Commande XXL de meubles",
+      "hu": "XXL bútorrendelés",
+      "pt": "Pedido XXL de móveis"
+    },
+    "lao_wood_bulk_all": {
+      "de": "Großauftrag für Holzwaren",
+      "en": "Bulk Woodworks Order",
+      "nl": "Groothandelsbestelling houtproducten",
+      "fr": "Commande de produits en bois en gros",
+      "hu": "Faáruk nagy tételben",
+      "pt": "Pedido de produtos de madeira em massa"
+    },
+    "lao_wood_bulk_all_t2": {
+      "de": "Großauftrag für Holzwaren – Stufe 2",
+      "en": "Bulk Woodworks Order – Tier 2",
+      "nl": "Groothandelsbestelling houtproducten – Niveau 2",
+      "fr": "Commande de produits en bois en gros – Niveau 2",
+      "hu": "Faáruk nagy tételben – Szint 2",
+      "pt": "Pedido de produtos de madeira em massa – Nível 2"
+    },
+    "lao_wood_bulk_all_t3": {
+      "de": "Großauftrag für Holzwaren – Stufe 3",
+      "en": "Bulk Woodworks Order – Tier 3",
+      "nl": "Groothandelsbestelling houtproducten – Niveau 3",
+      "fr": "Commande de produits en bois en gros – Niveau 3",
+      "hu": "Faáruk nagy tételben – Szint 3",
+      "pt": "Pedido de produtos de madeira em massa – Nível 3"
+    },
+    "lao_wood_furniture": {
+      "de": "Große Möbelbestellung",
+      "en": "Large Furniture Order",
+      "nl": "Grote meubelbestelling",
+      "fr": "Grande commande de meubles",
+      "hu": "Nagy bútorrendelés",
+      "pt": "Grande pedido de móveis"
+    },
+    "lao_wood_furniture_kitchen": {
+      "de": "Möbel & Küchenwaren",
+      "en": "Furniture & Kitchenware",
+      "nl": "Meubels en keukengerei",
+      "fr": "Meubles et ustensiles de cuisine",
+      "hu": "Bútorok és konyhai eszközök",
+      "pt": "Móveis e utensílios de cozinha"
+    },
+    "lao_wood_furniture_kitchen_t2": {
+      "de": "Möbel & Küchenwaren – Stufe 2",
+      "en": "Furniture & Kitchenware – Tier 2",
+      "nl": "Meubels en keukengerei – Niveau 2",
+      "fr": "Meubles et ustensiles de cuisine – Niveau 2",
+      "hu": "Bútorok és konyhai eszközök – Szint 2",
+      "pt": "Móveis e utensílios de cozinha – Nível 2"
+    },
+    "lao_wood_furniture_kitchen_t3": {
+      "de": "Möbel & Küchenwaren – Stufe 3",
+      "en": "Furniture & Kitchenware – Tier 3",
+      "nl": "Meubels en keukengerei – Niveau 3",
+      "fr": "Meubles et ustensiles de cuisine – Niveau 3",
+      "hu": "Bútorok és konyhai eszközök – Szint 3",
+      "pt": "Móveis e utensílios de cozinha – Nível 3"
+    },
+    "lao_wood_furniture_mixed": {
+      "de": "Gemischter Möbelauftrag",
+      "en": "Mixed Furniture Order",
+      "nl": "Gemengde meubelbestelling",
+      "fr": "Commande de meubles variés",
+      "hu": "Vegyes bútorrendelés",
+      "pt": "Pedido misto de móveis"
+    },
+    "lao_wood_furniture_mixed_t2": {
+      "de": "Gemischter Möbelauftrag – Stufe 2",
+      "en": "Mixed Furniture Order – Tier 2",
+      "nl": "Gemengde meubelbestelling – Niveau 2",
+      "fr": "Commande de meubles variés – Niveau 2",
+      "hu": "Vegyes bútorrendelés – Szint 2",
+      "pt": "Pedido misto de móveis – Nível 2"
+    },
+    "lao_wood_furniture_mixed_t3": {
+      "de": "Gemischter Möbelauftrag – Stufe 3",
+      "en": "Mixed Furniture Order – Tier 3",
+      "nl": "Gemengde meubelbestelling – Niveau 3",
+      "fr": "Commande de meubles variés – Niveau 3",
+      "hu": "Vegyes bútorrendelés – Szint 3",
+      "pt": "Pedido misto de móveis – Nível 3"
+    },
+    "lao_wood_s": {
+      "de": "Große Holzbestellung",
+      "en": "Large Wood order",
+      "nl": "Grote houtbestelling",
+      "fr": "Grande commande de bois",
+      "hu": "Nagy farendelés",
+      "pt": "Grande pedido de madeira"
+    }
+  },
+  "researchNames": {
+    "alliance_lao_bulk_all_t2": {
+      "de": "Gabelstapler-Fieber II",
+      "en": "Forklift Frenzy II",
+      "nl": "Heftruckgekte II",
+      "fr": "Folie des chariots élévateurs II",
+      "hu": "Targoncás őrület II",
+      "pt": "Frenesi das empilhadeiras II"
+    },
+    "alliance_lao_bulk_all_t3": {
+      "de": "Gabelstapler-Fieber III",
+      "en": "Forklift Frenzy III",
+      "nl": "Heftruckgekte III",
+      "fr": "Folie des chariots élévateurs III",
+      "hu": "Targoncás őrület III",
+      "pt": "Frenesi das empilhadeiras III"
+    },
+    "alliance_lao_bulk_all_unlock": {
+      "de": "Gabelstapler-Fieber",
+      "en": "Forklift Frenzy",
+      "nl": "Heftruckgekte",
+      "fr": "Folie des chariots élévateurs",
+      "hu": "Targoncás őrület",
+      "pt": "Frenesi das empilhadeiras"
+    },
+    "alliance_lao_food_basic_t2": {
+      "de": "Erntefracht II",
+      "en": "Harvest Haul II",
+      "nl": "Oogsttransport II",
+      "fr": "Récolte à gogo II",
+      "hu": "Betakarítási szállítmány II",
+      "pt": "Carga da colheita II"
+    },
+    "alliance_lao_food_basic_t3": {
+      "de": "Erntefracht III",
+      "en": "Harvest Haul III",
+      "nl": "Oogsttransport III",
+      "fr": "Récolte à gogo III",
+      "hu": "Betakarítási szállítmány III",
+      "pt": "Carga da colheita III"
+    },
+    "alliance_lao_food_basic_t4": {
+      "de": "Erntefracht IV",
+      "en": "Harvest Haul IV",
+      "nl": "Oogsttransport IV",
+      "fr": "Récolte à gogo IV",
+      "hu": "Betakarítási szállítmány IV",
+      "pt": "Carga da colheita IV"
+    },
+    "alliance_lao_food_basic_t5": {
+      "de": "Erntefracht V",
+      "en": "Harvest Haul V",
+      "nl": "Oogsttransport V",
+      "fr": "Récolte à gogo V",
+      "hu": "Betakarítási szállítmány V",
+      "pt": "Carga da colheita V"
+    },
+    "alliance_lao_food_everything_flour_t2": {
+      "de": "Mehlpower II",
+      "en": "Flour Power II",
+      "nl": "Meelkracht II",
+      "fr": "La force de la farine II",
+      "hu": "A liszt ereje II",
+      "pt": "Poder da farinha II"
+    },
+    "alliance_lao_food_everything_flour_t3": {
+      "de": "Mehlpower III",
+      "en": "Flour Power III",
+      "nl": "Meelkracht III",
+      "fr": "La force de la farine III",
+      "hu": "A liszt ereje III",
+      "pt": "Poder da farinha III"
+    },
+    "alliance_lao_food_everything_fruits_t2": {
+      "de": "Fruchtfieber II",
+      "en": "Fruit Frenzy II",
+      "nl": "Fruitgekte II",
+      "fr": "Folie des fruits II",
+      "hu": "Gyümölcsőrület II",
+      "pt": "Frenesi das frutas II"
+    },
+    "alliance_lao_food_everything_fruits_t3": {
+      "de": "Fruchtfieber III",
+      "en": "Fruit Frenzy III",
+      "nl": "Fruitgekte III",
+      "fr": "Folie des fruits III",
+      "hu": "Gyümölcsőrület III",
+      "pt": "Frenesi das frutas III"
+    },
+    "alliance_lao_food_everything_potato_t2": {
+      "de": "Kartoffelparty II",
+      "en": "Potato Party II",
+      "nl": "Aardappelfeest II",
+      "fr": "Fête de la pomme de terre II",
+      "hu": "Burgonyaparti II",
+      "pt": "Festa da batata II"
+    },
+    "alliance_lao_food_everything_potato_t3": {
+      "de": "Kartoffelparty III",
+      "en": "Potato Party III",
+      "nl": "Aardappelfeest III",
+      "fr": "Fête de la pomme de terre III",
+      "hu": "Burgonyaparti III",
+      "pt": "Festa da batata III"
+    },
+    "alliance_lao_food_fast_food_t2": {
+      "de": "Drive-in-Ansturm II",
+      "en": "Drive-Thru Rush II",
+      "nl": "Drive-throughdrukte II",
+      "fr": "Ruée au drive II",
+      "hu": "Autós kiszolgálási roham II",
+      "pt": "Correria no drive-thru II"
+    },
+    "alliance_lao_food_fast_food_t3": {
+      "de": "Drive-in-Ansturm III",
+      "en": "Drive-Thru Rush III",
+      "nl": "Drive-throughdrukte III",
+      "fr": "Ruée au drive III",
+      "hu": "Autós kiszolgálási roham III",
+      "pt": "Correria no drive-thru III"
+    },
+    "alliance_lao_food_going_green_t2": {
+      "de": "Alles im Grünen II",
+      "en": "All Green II",
+      "nl": "Helemaal groen II",
+      "fr": "Tout en vert II",
+      "hu": "Csupa zöld II",
+      "pt": "Tudo verde II"
+    },
+    "alliance_lao_food_going_green_t3": {
+      "de": "Alles im Grünen III",
+      "en": "All Green III",
+      "nl": "Helemaal groen III",
+      "fr": "Tout en vert III",
+      "hu": "Csupa zöld III",
+      "pt": "Tudo verde III"
+    },
+    "alliance_lao_food_meat_t2": {
+      "de": "Das Beste vom Metzger II",
+      "en": "Butcher's Best II",
+      "nl": "Het beste van de slager II",
+      "fr": "Le meilleur du boucher II",
+      "hu": "A hentes legjava II",
+      "pt": "O melhor do açougue II"
+    },
+    "alliance_lao_food_meat_t3": {
+      "de": "Das Beste vom Metzger III",
+      "en": "Butcher's Best III",
+      "nl": "Het beste van de slager III",
+      "fr": "Le meilleur du boucher III",
+      "hu": "A hentes legjava III",
+      "pt": "O melhor do açougue III"
+    },
+    "alliance_lao_food_mixed_bulks_t2": {
+      "de": "Snackstapel II",
+      "en": "Snack Stack II",
+      "nl": "Snackstapel II",
+      "fr": "Pile de snacks II",
+      "hu": "Ropogtatnivaló-halom II",
+      "pt": "Pilha de salgadinhos II"
+    },
+    "alliance_lao_food_mixed_bulks_t3": {
+      "de": "Snackstapel III",
+      "en": "Snack Stack III",
+      "nl": "Snackstapel III",
+      "fr": "Pile de snacks III",
+      "hu": "Ropogtatnivaló-halom III",
+      "pt": "Pilha de salgadinhos III"
+    },
+    "alliance_lao_food_mixed_bulks_t4": {
+      "de": "Snackstapel IV",
+      "en": "Snack Stack IV",
+      "nl": "Snackstapel IV",
+      "fr": "Pile de snacks IV",
+      "hu": "Ropogtatnivaló-halom IV",
+      "pt": "Pilha de salgadinhos IV"
+    },
+    "alliance_lao_food_mixed_bulks_t5": {
+      "de": "Snackstapel V",
+      "en": "Snack Stack V",
+      "nl": "Snackstapel V",
+      "fr": "Pile de snacks V",
+      "hu": "Ropogtatnivaló-halom V",
+      "pt": "Pilha de salgadinhos V"
+    },
+    "alliance_lao_mixed_chains_t2": {
+      "de": "Alleskönner II",
+      "en": "Jack of All Trades II",
+      "nl": "Manusje-van-alles II",
+      "fr": "Touche-à-tout II",
+      "hu": "Ezermester II",
+      "pt": "Pau para toda obra II"
+    },
+    "alliance_lao_mixed_chains_t3": {
+      "de": "Alleskönner III",
+      "en": "Jack of All Trades III",
+      "nl": "Manusje-van-alles III",
+      "fr": "Touche-à-tout III",
+      "hu": "Ezermester III",
+      "pt": "Pau para toda obra III"
+    },
+    "alliance_lao_mixed_chains_unlock": {
+      "de": "Alleskönner",
+      "en": "Jack of All Trades",
+      "nl": "Manusje-van-alles",
+      "fr": "Touche-à-tout",
+      "hu": "Ezermester",
+      "pt": "Pau para toda obra"
+    },
+    "alliance_lao_textile_recycle_basic_t2": {
+      "de": "Reste & Fasern II",
+      "en": "Scraps & Fibers II",
+      "nl": "Resten & vezels II",
+      "fr": "Chutes & fibres II",
+      "hu": "Hulladékok és rostok II",
+      "pt": "Retalhos e fibras II"
+    },
+    "alliance_lao_textile_recycle_basic_t3": {
+      "de": "Scraps & Fibers III",
+      "en": "Scraps & Fibers III",
+      "nl": "Scraps & Fibers III",
+      "fr": "Scraps & Fibers III",
+      "hu": "Scraps & Fibers III",
+      "pt": "Scraps & Fibers III"
+    },
+    "alliance_lao_textile_recycle_basic_unlock": {
+      "de": "Reste & Fasern",
+      "en": "Scraps & Fibers",
+      "nl": "Resten & vezels",
+      "fr": "Chutes & fibres",
+      "hu": "Hulladékok és rostok",
+      "pt": "Retalhos e fibras"
+    },
+    "alliance_lao_textile_recycle_processed_t2": {
+      "de": "Fäden & Granulat II",
+      "en": "Threads & Granules II",
+      "nl": "Draden & korrels II",
+      "fr": "Fils & granulés II",
+      "hu": "Fonalak és granulátumok II",
+      "pt": "Fios e grânulos II"
+    },
+    "alliance_lao_textile_recycle_processed_t3": {
+      "de": "Fäden & Granulat III",
+      "en": "Threads & Granules III",
+      "nl": "Draden & korrels III",
+      "fr": "Fils & granulés III",
+      "hu": "Fonalak és granulátumok III",
+      "pt": "Fios e grânulos III"
+    },
+    "alliance_lao_textile_recycle_processed_unlock": {
+      "de": "Fäden & Granulat",
+      "en": "Threads & Granules",
+      "nl": "Draden & korrels",
+      "fr": "Fils & granulés",
+      "hu": "Fonalak és granulátumok",
+      "pt": "Fios e grânulos"
+    },
+    "alliance_lao_textile_recycle_products_t2": {
+      "de": "Alltagsbedarf II",
+      "en": "Everyday Essentials II",
+      "nl": "Everyday Essentials II",
+      "fr": "Essentiels du quotidien II",
+      "hu": "Mindennapi kellékek II",
+      "pt": "Everyday Essentials II"
+    },
+    "alliance_lao_textile_recycle_products_t3": {
+      "de": "Alltagsbedarf III",
+      "en": "Everyday Essentials III",
+      "nl": "Dagelijkse benodigdheden III",
+      "fr": "Essentiels du quotidien III",
+      "hu": "Mindennapi kellékek III",
+      "pt": "Itens essenciais III"
+    },
+    "alliance_lao_textile_recycle_products_unlock": {
+      "de": "Alltagsbedarf",
+      "en": "Everyday Essentials",
+      "nl": "Everyday Essentials",
+      "fr": "Everyday Essentials",
+      "hu": "Everyday Essentials",
+      "pt": "Everyday Essentials"
+    },
+    "alliance_lao_wood_basic_t2": {
+      "de": "Holzstau II",
+      "en": "Log Jam II",
+      "nl": "Houtfile II",
+      "fr": "Embouteillage de bois II",
+      "hu": "Farönkdugó II",
+      "pt": "Engarrafamento de toras II"
+    },
+    "alliance_lao_wood_basic_t3": {
+      "de": "Holzstau III",
+      "en": "Log Jam III",
+      "nl": "Houtfile III",
+      "fr": "Embouteillage de bois III",
+      "hu": "Farönkdugó III",
+      "pt": "Engarrafamento de toras III"
+    },
+    "alliance_lao_wood_basic_unlock": {
+      "de": "Holzstau",
+      "en": "Log Jam",
+      "nl": "Houtfile",
+      "fr": "Embouteillage de bois",
+      "hu": "Farönkdugó",
+      "pt": "Engarrafamento de toras"
+    },
+    "alliance_lao_wood_bulk_all_t2": {
+      "de": "Möbelflotte II",
+      "en": "Furniture Fleet II",
+      "nl": "Meubelvloot II",
+      "fr": "Flotte de meubles II",
+      "hu": "Bútorflotta II",
+      "pt": "Frota de móveis II"
+    },
+    "alliance_lao_wood_bulk_all_t3": {
+      "de": "Möbelflotte III",
+      "en": "Furniture Fleet III",
+      "nl": "Meubelvloot III",
+      "fr": "Flotte de meubles III",
+      "hu": "Bútorflotta III",
+      "pt": "Frota de móveis III"
+    },
+    "alliance_lao_wood_bulk_all_unlock": {
+      "de": "Möbelflotte",
+      "en": "Furniture Fleet",
+      "nl": "Meubelvloot",
+      "fr": "Flotte de meubles",
+      "hu": "Bútorflotta",
+      "pt": "Frota de móveis"
+    },
+    "alliance_lao_wood_furniture_kitchen_t2": {
+      "de": "Küche & Komfort II",
+      "en": "Kitchen & Comfort II",
+      "nl": "Keuken & comfort II",
+      "fr": "Cuisine & confort II",
+      "hu": "Konyha és kényelem II",
+      "pt": "Cozinha e conforto II"
+    },
+    "alliance_lao_wood_furniture_kitchen_t3": {
+      "de": "Küche & Komfort III",
+      "en": "Kitchen & Comfort III",
+      "nl": "Keuken & comfort III",
+      "fr": "Cuisine & confort III",
+      "hu": "Konyha és kényelem III",
+      "pt": "Cozinha e conforto III"
+    },
+    "alliance_lao_wood_furniture_kitchen_unlock": {
+      "de": "Küche & Komfort",
+      "en": "Kitchen & Comfort",
+      "nl": "Keuken & comfort",
+      "fr": "Cuisine & confort",
+      "hu": "Konyha és kényelem",
+      "pt": "Cozinha e conforto"
+    },
+    "alliance_lao_wood_furniture_mixed_t2": {
+      "de": "Fortgeschrittener Holzauftrag II",
+      "en": "Advanced Wood Order II",
+      "nl": "Geavanceerde houtopdracht II",
+      "fr": "Commande de bois avancée II",
+      "hu": "Haladó faipari megrendelés II",
+      "pt": "Pedido avançado de madeira II"
+    },
+    "alliance_lao_wood_furniture_mixed_t3": {
+      "de": "Fortgeschrittener Holzauftrag III",
+      "en": "Advanced Wood Order III",
+      "nl": "Geavanceerde houtopdracht III",
+      "fr": "Commande de bois avancée III",
+      "hu": "Haladó faipari megrendelés III",
+      "pt": "Pedido avançado de madeira III"
+    },
+    "alliance_lao_wood_furniture_mixed_unlock": {
+      "de": "Fortgeschrittener Holzauftrag",
+      "en": "Advanced Wood Order",
+      "nl": "Geavanceerde houtopdracht",
+      "fr": "Commande de bois avancée",
+      "hu": "Haladó faipari megrendelés",
+      "pt": "Pedido avançado de madeira"
+    },
+    "alliance_member_limit_1": {
+      "de": "Allianz-Mitgliederlimit I",
+      "en": "Alliance Member Limit I",
+      "nl": "Ledenlimiet van de alliantie I",
+      "fr": "Limite de membres de l’alliance I",
+      "hu": "Szövetségi taglétszámkorlát I",
+      "pt": "Limite de membros da aliança I"
+    },
+    "alliance_member_limit_2": {
+      "de": "Allianz-Mitgliederlimit II",
+      "en": "Alliance Member Limit II",
+      "nl": "Ledenlimiet van de alliantie II",
+      "fr": "Limite de membres de l’alliance II",
+      "hu": "Szövetségi taglétszámkorlát II",
+      "pt": "Limite de membros da aliança II"
+    },
+    "alliance_member_limit_3": {
+      "de": "Allianz-Mitgliederlimit III",
+      "en": "Alliance Member Limit III",
+      "nl": "Ledenlimiet van de alliantie III",
+      "fr": "Limite de membres de l’alliance III",
+      "hu": "Szövetségi taglétszámkorlát III",
+      "pt": "Limite de membros da aliança III"
+    },
+    "alliance_member_limit_4": {
+      "de": "Allianz-Mitgliederlimit IV",
+      "en": "Alliance Member Limit IV",
+      "nl": "Ledenlimiet van de alliantie IV",
+      "fr": "Limite de membres de l’alliance IV",
+      "hu": "Szövetségi taglétszámkorlát IV",
+      "pt": "Limite de membros da aliança IV"
+    },
+    "alliance_member_limit_5": {
+      "de": "Allianz-Mitgliederlimit V",
+      "en": "Alliance Member Limit V",
+      "nl": "Ledenlimiet van de alliantie V",
+      "fr": "Limite de membres de l’alliance V",
+      "hu": "Szövetségi taglétszámkorlát V",
+      "pt": "Limite de membros da aliança V"
+    },
+    "alliance_member_limit_6": {
+      "de": "Allianz-Mitgliederlimit VI",
+      "en": "Alliance Member Limit VI",
+      "nl": "Ledenlimiet van de alliantie VI",
+      "fr": "Limite de membres de l’alliance VI",
+      "hu": "Szövetségi taglétszámkorlát VI",
+      "pt": "Limite de membros da aliança VI"
+    },
+    "alliance_member_limit_7": {
+      "de": "Allianz-Mitgliederlimit VII",
+      "en": "Alliance Member Limit VII",
+      "nl": "Ledenlimiet van de alliantie VII",
+      "fr": "Limite de membres de l’alliance VII",
+      "hu": "Szövetségi taglétszámkorlát VII",
+      "pt": "Limite de membros da aliança VII"
+    },
+    "alliance_member_limit_8": {
+      "de": "Allianz-Mitgliederlimit VIII",
+      "en": "Alliance Member Limit VIII",
+      "nl": "Ledenlimiet van de alliantie VIII",
+      "fr": "Limite de membres de l’alliance VIII",
+      "hu": "Szövetségi taglétszámkorlát VIII",
+      "pt": "Limite de membros da aliança VIII"
+    },
+    "alliance_shared_order_limit_1": {
+      "de": "Limit für Hilfsanfragen I",
+      "en": "Help Requests Limit I",
+      "nl": "Limiet voor hulpverzoeken I",
+      "fr": "Limite des demandes d’aide I",
+      "hu": "Segítségkérések korlátja I",
+      "pt": "Limite de solicitações de ajuda I"
+    },
+    "alliance_shared_order_limit_2": {
+      "de": "Limit für Hilfeanfragen II",
+      "en": "Help Request Limit II",
+      "nl": "Limiet voor hulpverzoeken II",
+      "fr": "Limite de demandes d’aide II",
+      "hu": "Segítségkérések korlátja II",
+      "pt": "Limite de pedidos de ajuda II"
+    },
+    "alliance_shared_order_limit_3": {
+      "de": "Limit für Hilfeanfragen III",
+      "en": "Help Request Limit III",
+      "nl": "Limiet voor hulpverzoeken III",
+      "fr": "Limite de demandes d’aide III",
+      "hu": "Segítségkérések korlátja III",
+      "pt": "Limite de pedidos de ajuda III"
+    },
+    "alliance_shared_order_limit_4": {
+      "de": "Limit für Hilfeanfragen IV",
+      "en": "Help Request Limit IV",
+      "nl": "Limiet voor hulpverzoeken IV",
+      "fr": "Limite de demandes d’aide IV",
+      "hu": "Segítségkérések korlátja IV",
+      "pt": "Limite de pedidos de ajuda IV"
+    },
+    "alliance_shared_order_limit_5": {
+      "de": "Limit für Hilfeanfragen V",
+      "en": "Help Request Limit V",
+      "nl": "Limiet voor hulpverzoeken V",
+      "fr": "Limite de demandes d’aide V",
+      "hu": "Segítségkérések korlátja V",
+      "pt": "Limite de pedidos de ajuda V"
+    },
+    "alliance_weekly_lao_limit_1": {
+      "de": "Wöchentliches Allianzauftragslimit I",
+      "en": "Weekly Alliance Order Limit I",
+      "nl": "Wekelijkse limiet voor alliantieopdrachten I",
+      "fr": "Limite hebdomadaire des commandes d’alliance I",
+      "hu": "Heti szövetségi megbízások korlátja I",
+      "pt": "Limite semanal de pedidos da aliança I"
+    },
+    "alliance_weekly_lao_limit_2": {
+      "de": "Allianzauftragslimit II",
+      "en": "Alliance Order Limit II",
+      "nl": "Limiet alliantieopdrachten II",
+      "fr": "Limite de commandes d’alliance II",
+      "hu": "Szövetségi megrendelések korlátja II",
+      "pt": "Limite de pedidos da aliança II"
     }
   }
 }
