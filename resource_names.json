@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updated": "2026-12-02",
   "languageNames": {
     "de": "Deutsch",
@@ -29,9 +29,9 @@
       },
       "research": {
         "message": [
-          "📢 **Alliance Notification** 📢",
-          ":flag_gb: A new alliance research has been started: {forschung}",
-          "{auftrag_details}"
+          "## 🧬 :flag_gb: New alliance research",
+          "### {forschung}",
+          "> {auftrag_details}"
         ],
         "researchName": "Research name",
         "price": "Price",
@@ -58,9 +58,9 @@
       },
       "research": {
         "message": [
-          "📢 **Allianzbenachrichtigung** 📢",
-          ":flag_de: Eine neue Allianzforschung wurde gestartet: {forschung}",
-          "{auftrag_details}"
+          "## 🧬 :flag_de: Neue Allianzforschung",
+          "### {forschung}",
+          "> {auftrag_details}"
         ],
         "researchName": "Forschungsname",
         "price": "Preis",
@@ -87,9 +87,9 @@
       },
       "research": {
         "message": [
-          "📢 **Alliantiemelding** 📢",
-          ":flag_nl: Er is een nieuw alliantieonderzoek gestart: {forschung}",
-          "{auftrag_details}"
+          "## 🧬 :flag_nl: Nieuw alliantieonderzoek",
+          "### {forschung}",
+          "> {auftrag_details}"
         ],
         "researchName": "Onderzoeksnaam",
         "price": "Prijs",
@@ -116,9 +116,9 @@
       },
       "research": {
         "message": [
-          "📢 **Notification d'alliance** 📢",
-          ":flag_fr: Une nouvelle recherche d'alliance a été lancée : {forschung}",
-          "{auftrag_details}"
+          "## 🧬 :flag_fr: Nouvelle recherche d'alliance",
+          "### {forschung}",
+          "> {auftrag_details}"
         ],
         "researchName": "Nom de la recherche",
         "price": "Prix",
@@ -145,9 +145,9 @@
       },
       "research": {
         "message": [
-          "📢 **Szövetségi értesítés** 📢",
-          ":flag_hu: Új szövetségi kutatás indult: {forschung}",
-          "{auftrag_details}"
+          "## 🧬 :flag_hu: Új szövetségi kutatás",
+          "### {forschung}",
+          "> {auftrag_details}"
         ],
         "researchName": "Kutatás neve",
         "price": "Ár",
@@ -174,9 +174,9 @@
       },
       "research": {
         "message": [
-          "📢 **Notificação da aliança** 📢",
-          ":flag_pt: Foi iniciada uma nova pesquisa da aliança: {forschung}",
-          "{auftrag_details}"
+          "## 🧬 :flag_pt: Nova pesquisa da aliança",
+          "### {forschung}",
+          "> {auftrag_details}"
         ],
         "researchName": "Nome da pesquisa",
         "price": "Preço",
