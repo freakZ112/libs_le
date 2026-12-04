@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "updated": "2026-12-02",
   "languageNames": {
     "de": "Deutsch",
@@ -12,10 +12,12 @@
   "texts": {
     "en": {
       "message": [
-        "📢 **Alliance Notification** 📢",
-        ":flag_gb: A new alliance order has been initiated and will run until {ende}",
-        "{auftrag_details}",
-        "Started by: {spieler}"
+        "## 📦 :flag_gb: New alliance order",
+        "### {auftrag}",
+        "> {waren}",
+        "> {bezahlung_zeile}",
+        "⏳ Runs until {ende}",
+        "👤 Started by: {spieler}"
       ],
       "pieces": "pcs",
       "containers": "containers",
@@ -41,10 +43,12 @@
     },
     "de": {
       "message": [
-        "📢 **Allianzbenachrichtigung** 📢",
-        ":flag_de: Ein neuer Allianzauftrag wurde gestartet und läuft bis {ende} Uhr",
-        "{auftrag_details}",
-        "Gestartet von: {spieler}"
+        "## 📦 :flag_de: Neuer Allianzauftrag",
+        "### {auftrag}",
+        "> {waren}",
+        "> {bezahlung_zeile}",
+        "⏳ Läuft bis {ende} Uhr",
+        "👤 Gestartet von: {spieler}"
       ],
       "pieces": "Stück",
       "containers": "Container",
@@ -70,10 +74,12 @@
     },
     "nl": {
       "message": [
-        "📢 **Alliantiemelding** 📢",
-        ":flag_nl: Er is een nieuwe alliantieopdracht gestart die loopt tot {ende}",
-        "{auftrag_details}",
-        "Gestart door: {spieler}"
+        "## 📦 :flag_nl: Nieuwe alliantieopdracht",
+        "### {auftrag}",
+        "> {waren}",
+        "> {bezahlung_zeile}",
+        "⏳ Loopt tot {ende}",
+        "👤 Gestart door: {spieler}"
       ],
       "pieces": "stuks",
       "containers": "containers",
@@ -99,10 +105,12 @@
     },
     "fr": {
       "message": [
-        "📢 **Notification d'alliance** 📢",
-        ":flag_fr: Une nouvelle commande d'alliance a été lancée et durera jusqu'au {ende}",
-        "{auftrag_details}",
-        "Lancée par : {spieler}"
+        "## 📦 :flag_fr: Nouvelle commande d'alliance",
+        "### {auftrag}",
+        "> {waren}",
+        "> {bezahlung_zeile}",
+        "⏳ Jusqu'au {ende}",
+        "👤 Lancée par: {spieler}"
       ],
       "pieces": "pièces",
       "containers": "conteneurs",
@@ -128,10 +136,12 @@
     },
     "hu": {
       "message": [
-        "📢 **Szövetségi értesítés** 📢",
-        ":flag_hu: Új szövetségi megbízás indult, amely eddig tart: {ende}",
-        "{auftrag_details}",
-        "Indította: {spieler}"
+        "## 📦 :flag_hu: Új szövetségi megbízás",
+        "### {auftrag}",
+        "> {waren}",
+        "> {bezahlung_zeile}",
+        "⏳ Eddig tart: {ende}",
+        "👤 Indította: {spieler}"
       ],
       "pieces": "db",
       "containers": "konténer",
@@ -157,10 +167,12 @@
     },
     "pt": {
       "message": [
-        "📢 **Notificação da aliança** 📢",
-        ":flag_pt: Foi iniciada uma nova encomenda de aliança, que decorre até {ende}",
-        "{auftrag_details}",
-        "Iniciada por: {spieler}"
+        "## 📦 :flag_pt: Nova encomenda de aliança",
+        "### {auftrag}",
+        "> {waren}",
+        "> {bezahlung_zeile}",
+        "⏳ Decorre até {ende}",
+        "👤 Iniciada por: {spieler}"
       ],
       "pieces": "unidades",
       "containers": "contentores",
