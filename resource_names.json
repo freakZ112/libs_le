@@ -16,8 +16,8 @@
         "### {auftrag}",
         "> {waren}",
         "> {bezahlung_zeile}",
-        "⏳ Runs until {ende}",
-        "👤 Started by: {spieler}"
+        "> ⏳ Runs until {ende}",
+        "> 👤 Started by: {spieler}"
       ],
       "pieces": "pcs",
       "containers": "containers",
@@ -47,8 +47,8 @@
         "### {auftrag}",
         "> {waren}",
         "> {bezahlung_zeile}",
-        "⏳ Läuft bis {ende} Uhr",
-        "👤 Gestartet von: {spieler}"
+        "> ⏳ Läuft bis {ende} Uhr",
+        "> 👤 Gestartet von: {spieler}"
       ],
       "pieces": "Stück",
       "containers": "Container",
@@ -78,8 +78,8 @@
         "### {auftrag}",
         "> {waren}",
         "> {bezahlung_zeile}",
-        "⏳ Loopt tot {ende}",
-        "👤 Gestart door: {spieler}"
+        "> ⏳ Loopt tot {ende}",
+        "> 👤 Gestart door: {spieler}"
       ],
       "pieces": "stuks",
       "containers": "containers",
@@ -109,8 +109,8 @@
         "### {auftrag}",
         "> {waren}",
         "> {bezahlung_zeile}",
-        "⏳ Jusqu'au {ende}",
-        "👤 Lancée par: {spieler}"
+        "> ⏳ Jusqu'au {ende}",
+        "> 👤 Lancée par: {spieler}"
       ],
       "pieces": "pièces",
       "containers": "conteneurs",
@@ -140,8 +140,8 @@
         "### {auftrag}",
         "> {waren}",
         "> {bezahlung_zeile}",
-        "⏳ Eddig tart: {ende}",
-        "👤 Indította: {spieler}"
+        "> ⏳ Eddig tart: {ende}",
+        "> 👤 Indította: {spieler}"
       ],
       "pieces": "db",
       "containers": "konténer",
@@ -171,8 +171,8 @@
         "### {auftrag}",
         "> {waren}",
         "> {bezahlung_zeile}",
-        "⏳ Decorre até {ende}",
-        "👤 Iniciada por: {spieler}"
+        "> ⏳ Decorre até {ende}",
+        "> 👤 Iniciada por: {spieler}"
       ],
       "pieces": "unidades",
       "containers": "contentores",
