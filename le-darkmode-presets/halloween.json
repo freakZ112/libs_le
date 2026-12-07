@@ -47,7 +47,11 @@
     "colorFilter": "saturate(90%) sepia(18%) hue-rotate(-20deg)",
     "tint": "rgba(90,40,110,0.20)",
     "roadFilter": "sepia(100%) saturate(180%) hue-rotate(-8deg) brightness(94%) contrast(106%)",
-    "buildingBrightness": 0.8
+    "buildingBrightness": 0.8,
+    "atmosphere": {
+      "color": "#5c2a0c",
+      "opacity": 1
+    }
   },
   "hud": {
     "assets": {
